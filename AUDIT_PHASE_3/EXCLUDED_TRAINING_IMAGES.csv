@@ -1,0 +1,10 @@
+image_id,file,gold_match,sha256,reason
+patch_0049,patch_0049.png,gold_018.png,08b306a7d79a194d,Exact pixel match with gold set
+patch_0145,patch_0145.png,gold_019.png,fd18709de57692c1,Exact pixel match with gold set
+patch_0146,patch_0146.png,gold_052.png,b4c465cf03dea199,Exact pixel match with gold set
+patch_0261,patch_0261.png,gold_053.png,502fd6accecab74c,Exact pixel match with gold set
+patch_0285,patch_0285.png,gold_077.png,1b883c3548569217,Exact pixel match with gold set
+patch_0446,patch_0446.png,gold_096.png,834fa3243932e490,Exact pixel match with gold set
+patch_0016,patch_0016.png,,d6a251a814354d80,"Unusable near-black frame (mean=4.00, std=2.62, max=8)"
+patch_0102,patch_0102.png,,58976358a4266b14,"Unusable near-black frame (mean=4.04, std=2.64, max=8)"
+patch_0158,patch_0158.png,,f1685cfdceadf8db,"Unusable near-black frame (mean=3.97, std=2.56, max=8)"

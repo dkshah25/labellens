@@ -1,0 +1,29 @@
+combination,count,pct_of_disagreements
+ok | stain,28,19.72
+broken_end | ok,12,8.45
+ok | slub,12,8.45
+hole | ok,11,7.75
+broken_end | stain,8,5.63
+hole | slub,8,5.63
+slub | stain,7,4.93
+broken_end | hole,7,4.93
+broken_end | slub,6,4.23
+hole | stain,6,4.23
+ok | stain | stain,6,4.23
+ok | ok | stain,4,2.82
+broken_end | slub | slub,3,2.11
+hole | stain | stain,3,2.11
+hole | ok | ok,3,2.11
+slub | slub | stain,2,1.41
+hole | ok | stain,2,1.41
+broken_end | broken_end | slub,2,1.41
+ok | ok | slub,2,1.41
+hole | slub | slub,2,1.41
+hole | hole | stain,1,0.7
+broken_end | ok | ok,1,0.7
+broken_end | hole | hole,1,0.7
+ok | slub | slub,1,0.7
+broken_end | broken_end | hole,1,0.7
+broken_end | broken_end | ok,1,0.7
+slub | stain | stain,1,0.7
+ok,1,0.7

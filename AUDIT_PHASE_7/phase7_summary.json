@@ -1,0 +1,39 @@
+{
+  "results": [
+    {
+      "strategy": "A_HOUSE_RULE",
+      "n_train": 441,
+      "n_excluded_from_450": 9,
+      "gold_accuracy": 0.8833,
+      "gold_macro_f1": 0.8814
+    },
+    {
+      "strategy": "B_UNANIMOUS_ONLY",
+      "n_train": 304,
+      "n_excluded_from_450": 146,
+      "gold_accuracy": 0.9083,
+      "gold_macro_f1": 0.9077
+    },
+    {
+      "strategy": "C_FINAL_CLEANED",
+      "n_train": 433,
+      "n_excluded_from_450": 17,
+      "gold_accuracy": 0.9167,
+      "gold_macro_f1": 0.9153
+    }
+  ],
+  "macro_f1_diff_C_minus_A": {
+    "point_est": 0.0339,
+    "ci_95": [
+      0.0081,
+      0.071
+    ]
+  },
+  "macro_f1_diff_C_minus_B": {
+    "point_est": 0.0076,
+    "ci_95": [
+      0.0,
+      0.0267
+    ]
+  }
+}

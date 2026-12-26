@@ -1,0 +1,10 @@
+category,check,status,detail
+DATA,Original CSVs intact,PASS,"ann=1050, gold=120"
+DATA,Image counts,PASS,"train=450, gold=120"
+DATA,Excluded images absent from clean_labels.csv,PASS,overlap=0
+ANNOTATION,All 450 images accounted for in label_audit.csv,PASS,rows=450
+ANNOTATION,Uncertain records not silently relabelled,PASS,uncertain_in_clean=0
+MODELLING,3-way gold comparison completed,PASS,strategies=3
+VISUAL_REVIEW,At least 60 difficult images reviewed,PASS,reviewed=60
+VISUAL_REVIEW,Independent human blind validation (20 images),PENDING HUMAN REVIEW,GUIDE_VALIDATION_20.csv prepared; awaiting human reviewer
+DOCUMENTATION,Memo <= 300 words,PASS,words=221

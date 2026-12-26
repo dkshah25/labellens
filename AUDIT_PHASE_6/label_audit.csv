@@ -1,0 +1,451 @@
+image_id,original_labels,house_rule_label,model_suggestion,model_confidence,review_label,final_label,action,reason,correction_source,confidence,batch,review_status
+patch_0001,A=broken_end;B=broken_end;C=N/A,broken_end,broken_end,0.7144,broken_end,broken_end,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,1,COMPLETED
+patch_0002,A=ok;B=ok;C=N/A,ok,ok,0.7375,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,1,COMPLETED
+patch_0003,A=stain;B=stain;C=N/A,stain,stain,0.2969,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,1,COMPLETED
+patch_0004,A=ok;B=broken_end;C=N/A,ok,ok,0.7068,ok,ok,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,1,COMPLETED
+patch_0005,A=stain;B=ok;C=N/A,stain,ok,0.8205,ok,ok,RELABEL,Inspector conflict (stain/ok/N/A); model-assisted visual check supports ok (p=0.82),MODEL_ASSISTED_REVIEW,Medium,1,COMPLETED
+patch_0006,A=broken_end;B=slub;C=N/A,broken_end,slub,0.596,broken_end,broken_end,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,1,COMPLETED
+patch_0007,A=stain;B=stain;C=N/A,stain,ok,0.5285,stain,stain,KEEP,Unanimous inspector agreement; retained despite low OOF margin,MODEL_ASSISTED_REVIEW,High,1,COMPLETED
+patch_0008,A=slub;B=broken_end;C=N/A,slub,slub,0.7205,slub,slub,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,1,COMPLETED
+patch_0009,A=ok;B=ok;C=N/A,ok,ok,0.7376,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,1,COMPLETED
+patch_0010,A=slub;B=slub;C=N/A,slub,slub,0.7003,slub,slub,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,1,COMPLETED
+patch_0011,A=hole;B=hole;C=N/A,hole,hole,0.7074,hole,hole,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,1,COMPLETED
+patch_0012,A=stain;B=stain;C=N/A,stain,ok,0.5209,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,1,COMPLETED
+patch_0013,A=slub;B=slub;C=N/A,slub,slub,0.7354,slub,slub,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,1,COMPLETED
+patch_0014,A=ok;B=ok;C=N/A,ok,ok,0.7619,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,1,COMPLETED
+patch_0015,A=ok;B=ok;C=N/A,ok,ok,0.72,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,1,COMPLETED
+patch_0016,A=ok;B=ok;C=N/A,,,,,,REMOVE,Excluded in Phase 3 hygiene (train-gold duplicate or unusable near-black frame),HYGIENE_EXCLUSION,Confirmed,1,COMPLETED
+patch_0017,A=ok;B=ok;C=N/A,ok,ok,0.7608,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,1,COMPLETED
+patch_0018,A=hole;B=hole;C=N/A,hole,hole,0.6437,hole,hole,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,1,COMPLETED
+patch_0019,A=ok;B=ok;C=N/A,ok,ok,0.7359,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,1,COMPLETED
+patch_0020,A=ok;B=ok;C=N/A,ok,ok,0.717,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,1,COMPLETED
+patch_0021,A=stain;B=stain;C=N/A,stain,stain,0.5824,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,1,COMPLETED
+patch_0022,A=slub;B=slub;C=N/A,slub,slub,0.5926,slub,slub,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,1,COMPLETED
+patch_0023,A=broken_end;B=broken_end;C=N/A,broken_end,broken_end,0.6223,broken_end,broken_end,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,1,COMPLETED
+patch_0024,A=hole;B=hole;C=N/A,hole,hole,0.6111,hole,hole,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,1,COMPLETED
+patch_0025,A=stain;B=stain;C=N/A,stain,stain,0.7459,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,1,COMPLETED
+patch_0026,A=ok;B=ok;C=N/A,ok,ok,0.6426,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,1,COMPLETED
+patch_0027,A=stain;B=ok;C=N/A,stain,ok,0.5984,stain,stain,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,1,COMPLETED
+patch_0028,A=stain;B=stain;C=N/A,stain,ok,0.6952,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,1,COMPLETED
+patch_0029,A=ok;B=ok;C=N/A,ok,ok,0.805,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,1,COMPLETED
+patch_0030,A=slub;B=slub;C=N/A,slub,slub,0.5596,slub,slub,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,1,COMPLETED
+patch_0031,A=ok;B=ok;C=N/A,ok,ok,0.7595,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,1,COMPLETED
+patch_0032,A=hole;B=hole;C=N/A,hole,hole,0.8602,hole,hole,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,1,COMPLETED
+patch_0033,A=hole;B=hole;C=N/A,hole,hole,0.8344,hole,hole,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,1,COMPLETED
+patch_0034,A=broken_end;B=broken_end;C=N/A,broken_end,broken_end,0.5963,broken_end,broken_end,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,1,COMPLETED
+patch_0035,A=ok;B=ok;C=N/A,ok,ok,0.8169,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,1,COMPLETED
+patch_0036,A=stain;B=stain;C=N/A,stain,stain,0.7731,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,1,COMPLETED
+patch_0037,A=hole;B=ok;C=N/A,hole,hole,0.7543,hole,hole,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,1,COMPLETED
+patch_0038,A=ok;B=ok;C=N/A,ok,ok,0.7911,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,1,COMPLETED
+patch_0039,A=hole;B=hole;C=N/A,hole,hole,0.7453,hole,hole,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,1,COMPLETED
+patch_0040,A=ok;B=stain;C=N/A,ok,ok,0.7469,ok,ok,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,1,COMPLETED
+patch_0041,A=broken_end;B=broken_end;C=N/A,broken_end,broken_end,0.6299,broken_end,broken_end,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,1,COMPLETED
+patch_0042,A=hole;B=ok;C=N/A,hole,hole,0.4123,hole,hole,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,1,COMPLETED
+patch_0043,A=ok;B=slub;C=N/A,ok,ok,0.767,ok,ok,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,1,COMPLETED
+patch_0044,A=ok;B=ok;C=N/A,ok,ok,0.6899,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,1,COMPLETED
+patch_0045,A=broken_end;B=broken_end;C=N/A,broken_end,broken_end,0.7168,broken_end,broken_end,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,1,COMPLETED
+patch_0046,A=stain;B=stain;C=N/A,stain,stain,0.5764,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,1,COMPLETED
+patch_0047,A=stain;B=ok;C=N/A,stain,stain,0.5242,stain,stain,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,1,COMPLETED
+patch_0048,A=ok;B=ok;C=N/A,ok,ok,0.7338,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,1,COMPLETED
+patch_0049,A=ok;B=ok;C=N/A,,,,,,REMOVE,Excluded in Phase 3 hygiene (train-gold duplicate or unusable near-black frame),HYGIENE_EXCLUSION,Confirmed,1,COMPLETED
+patch_0050,A=ok;B=ok;C=N/A,ok,ok,0.4802,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,1,COMPLETED
+patch_0051,A=hole;B=hole;C=N/A,hole,hole,0.802,hole,hole,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0052,A=ok;B=ok;C=N/A,ok,ok,0.6795,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0053,A=stain;B=stain;C=N/A,stain,ok,0.6197,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0054,A=broken_end;B=broken_end;C=N/A,broken_end,broken_end,0.652,broken_end,broken_end,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0055,A=ok;B=hole;C=N/A,ok,ok,0.7495,ok,ok,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,2,COMPLETED
+patch_0056,A=ok;B=stain;C=N/A,ok,stain,0.7079,ok,ok,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,2,COMPLETED
+patch_0057,A=hole;B=stain;C=N/A,hole,hole,0.6814,hole,hole,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,2,COMPLETED
+patch_0058,A=ok;B=ok;C=N/A,ok,ok,0.7691,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0059,A=slub;B=slub;C=N/A,slub,slub,0.8668,slub,slub,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0060,A=hole;B=hole;C=N/A,hole,hole,0.5498,hole,hole,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0061,A=stain;B=stain;C=N/A,stain,stain,0.7052,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0062,A=ok;B=ok;C=N/A,ok,ok,0.684,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0063,A=ok;B=ok;C=N/A,ok,ok,0.6866,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0064,A=ok;B=ok;C=N/A,ok,ok,0.7282,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0065,A=stain;B=stain;C=N/A,stain,stain,0.6699,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0066,A=slub;B=ok;C=N/A,slub,ok,0.497,slub,slub,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,2,COMPLETED
+patch_0067,A=ok;B=ok;C=N/A,ok,ok,0.7585,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0068,A=broken_end;B=broken_end;C=N/A,broken_end,broken_end,0.6974,broken_end,broken_end,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0069,A=ok;B=ok;C=N/A,ok,ok,0.7262,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0070,A=ok;B=ok;C=N/A,ok,ok,0.7687,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0071,A=stain;B=stain;C=N/A,stain,stain,0.7185,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0072,A=slub;B=slub;C=N/A,slub,slub,0.7472,slub,slub,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0073,A=hole;B=hole;C=N/A,hole,hole,0.7089,hole,hole,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0074,A=ok;B=ok;C=N/A,ok,ok,0.794,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0075,A=broken_end;B=broken_end;C=N/A,broken_end,broken_end,0.4541,broken_end,broken_end,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0076,A=slub;B=slub;C=N/A,slub,slub,0.5108,slub,slub,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0077,A=ok;B=ok;C=N/A,ok,ok,0.7953,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0078,A=hole;B=hole;C=N/A,hole,hole,0.66,hole,hole,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0079,A=ok;B=ok;C=N/A,ok,ok,0.7342,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0080,A=hole;B=hole;C=N/A,hole,hole,0.6802,hole,hole,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0081,A=ok;B=ok;C=N/A,ok,ok,0.7701,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0082,A=slub;B=slub;C=N/A,slub,slub,0.7672,slub,slub,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0083,A=stain;B=stain;C=N/A,stain,stain,0.7169,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0084,A=ok;B=ok;C=N/A,ok,ok,0.7616,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0085,A=ok;B=ok;C=N/A,ok,ok,0.6996,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0086,A=stain;B=stain;C=N/A,stain,stain,0.4709,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0087,A=stain;B=stain;C=N/A,stain,stain,0.4767,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0088,A=ok;B=ok;C=N/A,ok,ok,0.7729,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0089,A=ok;B=ok;C=N/A,ok,ok,0.7411,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0090,A=ok;B=ok;C=N/A,ok,ok,0.8038,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0091,A=stain;B=stain;C=N/A,stain,ok,0.5129,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0092,A=ok;B=ok;C=N/A,ok,ok,0.585,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0093,A=stain;B=stain;C=N/A,stain,stain,0.5914,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0094,A=stain;B=stain;C=N/A,stain,stain,0.7061,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0095,A=ok;B=ok;C=N/A,ok,ok,0.6721,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0096,A=ok;B=ok;C=N/A,ok,ok,0.7299,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0097,A=hole;B=hole;C=N/A,hole,hole,0.8333,hole,hole,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0098,A=stain;B=stain;C=N/A,stain,stain,0.664,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0099,A=stain;B=stain;C=N/A,stain,stain,0.6536,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0100,A=slub;B=slub;C=N/A,slub,slub,0.8094,slub,slub,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,2,COMPLETED
+patch_0101,A=ok;B=ok;C=N/A,ok,ok,0.7683,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0102,A=ok;B=ok;C=N/A,,,,,,REMOVE,Excluded in Phase 3 hygiene (train-gold duplicate or unusable near-black frame),HYGIENE_EXCLUSION,Confirmed,3,COMPLETED
+patch_0103,A=stain;B=stain;C=N/A,stain,stain,0.6947,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0104,A=hole;B=hole;C=N/A,hole,hole,0.6331,hole,hole,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0105,A=ok;B=stain;C=N/A,ok,ok,0.7664,ok,ok,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,3,COMPLETED
+patch_0106,A=ok;B=stain;C=N/A,ok,ok,0.7193,ok,ok,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,3,COMPLETED
+patch_0107,A=stain;B=stain;C=N/A,stain,stain,0.6649,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0108,A=stain;B=stain;C=N/A,stain,stain,0.6748,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0109,A=ok;B=ok;C=N/A,ok,ok,0.6976,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0110,A=ok;B=ok;C=N/A,ok,ok,0.7326,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0111,A=broken_end;B=broken_end;C=N/A,broken_end,broken_end,0.663,broken_end,broken_end,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0112,A=ok;B=ok;C=N/A,ok,ok,0.7502,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0113,A=stain;B=stain;C=N/A,stain,stain,0.6534,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0114,A=ok;B=ok;C=N/A,ok,ok,0.7446,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0115,A=slub;B=slub;C=N/A,slub,slub,0.8202,slub,slub,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0116,A=ok;B=ok;C=N/A,ok,ok,0.6778,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0117,A=ok;B=ok;C=N/A,ok,ok,0.7098,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0118,A=ok;B=ok;C=N/A,ok,ok,0.7194,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0119,A=stain;B=stain;C=N/A,stain,stain,0.7034,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0120,A=ok;B=ok;C=N/A,ok,ok,0.7688,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0121,A=hole;B=hole;C=N/A,hole,hole,0.6156,hole,hole,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0122,A=hole;B=hole;C=N/A,hole,hole,0.6086,hole,hole,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0123,A=ok;B=ok;C=N/A,ok,ok,0.7544,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0124,A=ok;B=ok;C=N/A,ok,ok,0.7378,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0125,A=ok;B=ok;C=N/A,ok,ok,0.75,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0126,A=ok;B=ok;C=N/A,ok,ok,0.7135,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0127,A=stain;B=stain;C=N/A,stain,stain,0.6534,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0128,A=slub;B=broken_end;C=N/A,slub,broken_end,0.7146,broken_end,broken_end,RELABEL,Inspector conflict (slub/broken_end/N/A); model-assisted visual check supports broken_end (p=0.71),MODEL_ASSISTED_REVIEW,Medium,3,COMPLETED
+patch_0129,A=ok;B=ok;C=N/A,ok,ok,0.7468,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0130,A=stain;B=stain;C=N/A,stain,stain,0.5793,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0131,A=ok;B=ok;C=N/A,ok,ok,0.7915,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0132,A=ok;B=ok;C=N/A,ok,ok,0.7925,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0133,A=hole;B=hole;C=N/A,hole,hole,0.5413,hole,hole,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0134,A=stain;B=ok;C=N/A,stain,ok,0.6823,stain,stain,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,3,COMPLETED
+patch_0135,A=ok;B=ok;C=N/A,ok,ok,0.7663,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0136,A=hole;B=hole;C=N/A,hole,hole,0.7109,hole,hole,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0137,A=ok;B=ok;C=N/A,ok,ok,0.7514,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0138,A=ok;B=ok;C=N/A,ok,ok,0.7072,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0139,A=slub;B=slub;C=N/A,slub,slub,0.762,slub,slub,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0140,A=ok;B=ok;C=N/A,ok,ok,0.5364,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0141,A=broken_end;B=broken_end;C=N/A,broken_end,broken_end,0.6821,broken_end,broken_end,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0142,A=broken_end;B=broken_end;C=N/A,broken_end,broken_end,0.4373,broken_end,broken_end,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0143,A=stain;B=stain;C=N/A,stain,stain,0.5806,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0144,A=stain;B=stain;C=N/A,stain,stain,0.7346,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0145,A=ok;B=hole;C=N/A,,,,,,REMOVE,Excluded in Phase 3 hygiene (train-gold duplicate or unusable near-black frame),HYGIENE_EXCLUSION,Confirmed,3,COMPLETED
+patch_0146,A=ok;B=ok;C=N/A,,,,,,REMOVE,Excluded in Phase 3 hygiene (train-gold duplicate or unusable near-black frame),HYGIENE_EXCLUSION,Confirmed,3,COMPLETED
+patch_0147,A=ok;B=ok;C=N/A,ok,ok,0.7591,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0148,A=slub;B=slub;C=N/A,slub,slub,0.8898,slub,slub,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0149,A=stain;B=stain;C=N/A,stain,stain,0.7344,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0150,A=stain;B=stain;C=N/A,stain,stain,0.7244,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,3,COMPLETED
+patch_0151,A=broken_end;B=broken_end;C=broken_end,broken_end,broken_end,0.6418,broken_end,broken_end,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,4,COMPLETED
+patch_0152,A=stain;B=stain;C=stain,stain,stain,0.7132,stain,stain,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,4,COMPLETED
+patch_0153,A=ok;B=ok;C=ok,ok,ok,0.6739,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,4,COMPLETED
+patch_0154,A=hole;B=hole;C=hole,hole,hole,0.4505,hole,hole,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,4,COMPLETED
+patch_0155,A=broken_end;B=broken_end;C=broken_end,broken_end,broken_end,0.7546,broken_end,broken_end,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,4,COMPLETED
+patch_0156,A=ok;B=ok;C=ok,ok,ok,0.7566,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,4,COMPLETED
+patch_0157,A=stain;B=stain;C=stain,stain,stain,0.7573,stain,stain,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,4,COMPLETED
+patch_0158,A=ok;B=ok;C=ok,,,,,,REMOVE,Excluded in Phase 3 hygiene (train-gold duplicate or unusable near-black frame),HYGIENE_EXCLUSION,Confirmed,4,COMPLETED
+patch_0159,A=slub;B=slub;C=broken_end,slub,slub,0.7733,slub,slub,KEEP,Retained via MAJORITY_2_OF_3,HOUSE_RULE,Medium,4,COMPLETED
+patch_0160,A=ok;B=ok;C=ok,ok,ok,0.7119,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,4,COMPLETED
+patch_0161,A=ok;B=ok;C=ok,ok,ok,0.6822,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,4,COMPLETED
+patch_0162,A=stain;B=ok;C=ok,ok,ok,0.4574,ok,ok,KEEP,Retained via MAJORITY_2_OF_3,HOUSE_RULE,Medium,4,COMPLETED
+patch_0163,A=ok;B=ok;C=ok,ok,ok,0.7836,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,4,COMPLETED
+patch_0164,A=slub;B=slub;C=slub,slub,slub,0.7755,slub,slub,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,4,COMPLETED
+patch_0165,A=ok;B=ok;C=ok,ok,ok,0.7543,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,4,COMPLETED
+patch_0166,A=ok;B=ok;C=ok,ok,ok,0.7952,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,4,COMPLETED
+patch_0167,A=stain;B=stain;C=stain,stain,stain,0.6265,stain,stain,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,4,COMPLETED
+patch_0168,A=ok;B=ok;C=ok,ok,ok,0.7741,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,4,COMPLETED
+patch_0169,A=slub;B=slub;C=broken_end,slub,slub,0.7804,slub,slub,KEEP,Retained via MAJORITY_2_OF_3,HOUSE_RULE,Medium,4,COMPLETED
+patch_0170,A=hole;B=hole;C=hole,hole,hole,0.8192,hole,hole,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,4,COMPLETED
+patch_0171,A=slub;B=stain;C=slub,slub,slub,0.7775,slub,slub,KEEP,Retained via MAJORITY_2_OF_3,HOUSE_RULE,Medium,4,COMPLETED
+patch_0172,A=ok;B=ok;C=ok,ok,ok,0.8007,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,4,COMPLETED
+patch_0173,A=hole;B=hole;C=hole,hole,hole,0.61,hole,hole,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,4,COMPLETED
+patch_0174,A=hole;B=stain;C=ok,hole,stain,0.7526,stain,stain,RELABEL,Inspector conflict (hole/stain/ok); model-assisted visual check supports stain (p=0.75),MODEL_ASSISTED_REVIEW,Medium,4,COMPLETED
+patch_0175,A=slub;B=slub;C=slub,slub,slub,0.6968,slub,slub,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,4,COMPLETED
+patch_0176,A=stain;B=stain;C=stain,stain,stain,0.6622,stain,stain,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,4,COMPLETED
+patch_0177,A=slub;B=broken_end;C=broken_end,broken_end,broken_end,0.6552,broken_end,broken_end,KEEP,Retained via MAJORITY_2_OF_3,HOUSE_RULE,Medium,4,COMPLETED
+patch_0178,A=hole;B=stain;C=stain,stain,stain,0.5842,stain,stain,KEEP,Retained via MAJORITY_2_OF_3,HOUSE_RULE,Medium,4,COMPLETED
+patch_0179,A=hole;B=hole;C=stain,hole,hole,0.7319,hole,hole,KEEP,Retained via MAJORITY_2_OF_3,HOUSE_RULE,Medium,4,COMPLETED
+patch_0180,A=ok;B=hole;C=ok,ok,ok,0.7549,ok,ok,KEEP,Retained via MAJORITY_2_OF_3,HOUSE_RULE,Medium,4,COMPLETED
+patch_0181,A=broken_end;B=broken_end;C=broken_end,broken_end,slub,0.3338,broken_end,broken_end,KEEP,Unanimous inspector agreement; retained despite low OOF margin,MODEL_ASSISTED_REVIEW,High,4,COMPLETED
+patch_0182,A=broken_end;B=broken_end;C=broken_end,broken_end,broken_end,0.7087,broken_end,broken_end,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,4,COMPLETED
+patch_0183,A=ok;B=broken_end;C=ok,ok,ok,0.7225,ok,ok,KEEP,Retained via MAJORITY_2_OF_3,HOUSE_RULE,Medium,4,COMPLETED
+patch_0184,A=slub;B=slub;C=slub,slub,slub,0.6652,slub,slub,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,4,COMPLETED
+patch_0185,A=ok;B=ok;C=ok,ok,ok,0.7885,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,4,COMPLETED
+patch_0186,A=hole;B=hole;C=hole,hole,hole,0.6182,hole,hole,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,4,COMPLETED
+patch_0187,A=broken_end;B=broken_end;C=broken_end,broken_end,broken_end,0.6382,broken_end,broken_end,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,4,COMPLETED
+patch_0188,A=ok;B=hole;C=ok,ok,ok,0.7638,ok,ok,KEEP,Retained via MAJORITY_2_OF_3,HOUSE_RULE,Medium,4,COMPLETED
+patch_0189,A=broken_end;B=slub;C=slub,slub,slub,0.5624,slub,slub,KEEP,Retained via MAJORITY_2_OF_3,HOUSE_RULE,Medium,4,COMPLETED
+patch_0190,A=ok;B=ok;C=ok,ok,ok,0.7297,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,4,COMPLETED
+patch_0191,A=hole;B=hole;C=hole,hole,hole,0.614,hole,hole,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,4,COMPLETED
+patch_0192,A=broken_end;B=broken_end;C=broken_end,broken_end,broken_end,0.5596,broken_end,broken_end,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,4,COMPLETED
+patch_0193,A=slub;B=slub;C=slub,slub,slub,0.4574,slub,slub,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,4,COMPLETED
+patch_0194,A=broken_end;B=broken_end;C=broken_end,broken_end,broken_end,0.5935,broken_end,broken_end,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,4,COMPLETED
+patch_0195,A=ok;B=ok;C=ok,ok,ok,0.7264,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,4,COMPLETED
+patch_0196,A=ok;B=ok;C=ok,ok,ok,0.7268,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,4,COMPLETED
+patch_0197,A=broken_end;B=broken_end;C=broken_end,broken_end,broken_end,0.6709,broken_end,broken_end,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,4,COMPLETED
+patch_0198,A=ok;B=ok;C=ok,ok,ok,0.7848,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,4,COMPLETED
+patch_0199,A=stain;B=stain;C=stain,stain,stain,0.6303,stain,stain,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,4,COMPLETED
+patch_0200,A=broken_end;B=broken_end;C=broken_end,broken_end,broken_end,0.6568,broken_end,broken_end,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,4,COMPLETED
+patch_0201,A=hole;B=hole;C=hole,hole,hole,0.6431,hole,hole,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,5,COMPLETED
+patch_0202,A=ok;B=ok;C=ok,ok,ok,0.7876,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,5,COMPLETED
+patch_0203,A=hole;B=broken_end;C=hole,hole,hole,0.586,hole,hole,KEEP,Retained via MAJORITY_2_OF_3,HOUSE_RULE,Medium,5,COMPLETED
+patch_0204,A=hole;B=hole;C=hole,hole,hole,0.7803,hole,hole,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,5,COMPLETED
+patch_0205,A=hole;B=hole;C=hole,hole,hole,0.6201,hole,hole,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,5,COMPLETED
+patch_0206,A=stain;B=stain;C=ok,stain,stain,0.4978,stain,stain,KEEP,Retained via MAJORITY_2_OF_3,HOUSE_RULE,Medium,5,COMPLETED
+patch_0207,A=ok;B=slub;C=ok,ok,ok,0.7451,ok,ok,KEEP,Retained via MAJORITY_2_OF_3,HOUSE_RULE,Medium,5,COMPLETED
+patch_0208,A=hole;B=hole;C=hole,hole,hole,0.8177,hole,hole,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,5,COMPLETED
+patch_0209,A=ok;B=ok;C=ok,ok,ok,0.694,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,5,COMPLETED
+patch_0210,A=ok;B=ok;C=ok,ok,ok,0.7294,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,5,COMPLETED
+patch_0211,A=ok;B=ok;C=ok,ok,ok,0.784,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,5,COMPLETED
+patch_0212,A=ok;B=ok;C=ok,ok,ok,0.7659,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,5,COMPLETED
+patch_0213,A=ok;B=ok;C=ok,ok,ok,0.7935,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,5,COMPLETED
+patch_0214,A=ok;B=ok;C=ok,ok,ok,0.6913,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,5,COMPLETED
+patch_0215,A=ok;B=ok;C=ok,ok,ok,0.775,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,5,COMPLETED
+patch_0216,A=slub;B=ok;C=slub,slub,slub,0.7164,slub,slub,KEEP,Retained via MAJORITY_2_OF_3,HOUSE_RULE,Medium,5,COMPLETED
+patch_0217,A=slub;B=slub;C=slub,slub,slub,0.7254,slub,slub,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,5,COMPLETED
+patch_0218,A=ok;B=ok;C=ok,ok,ok,0.7496,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,5,COMPLETED
+patch_0219,A=ok;B=ok;C=ok,ok,ok,0.6508,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,5,COMPLETED
+patch_0220,A=stain;B=stain;C=stain,stain,stain,0.4994,stain,stain,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,5,COMPLETED
+patch_0221,A=stain;B=hole;C=ok,stain,ok,0.7632,stain,stain,KEEP,Retained via CONFLICT_3_WAY,HOUSE_RULE,Medium,5,COMPLETED
+patch_0222,A=broken_end;B=hole;C=broken_end,broken_end,broken_end,0.6628,broken_end,broken_end,KEEP,Retained via MAJORITY_2_OF_3,HOUSE_RULE,Medium,5,COMPLETED
+patch_0223,A=stain;B=stain;C=ok,stain,ok,0.6337,stain,stain,KEEP,Retained via MAJORITY_2_OF_3,HOUSE_RULE,Medium,5,COMPLETED
+patch_0224,A=ok;B=ok;C=ok,ok,ok,0.6981,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,5,COMPLETED
+patch_0225,A=stain;B=stain;C=stain,stain,stain,0.6215,stain,stain,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,5,COMPLETED
+patch_0226,A=ok;B=ok;C=ok,ok,ok,0.7048,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,5,COMPLETED
+patch_0227,A=ok;B=ok;C=ok,ok,ok,0.7098,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,5,COMPLETED
+patch_0228,A=broken_end;B=broken_end;C=broken_end,broken_end,broken_end,0.6808,broken_end,broken_end,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,5,COMPLETED
+patch_0229,A=broken_end;B=broken_end;C=broken_end,broken_end,broken_end,0.6837,broken_end,broken_end,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,5,COMPLETED
+patch_0230,A=slub;B=hole;C=slub,slub,slub,0.6544,slub,slub,KEEP,Retained via MAJORITY_2_OF_3,HOUSE_RULE,Medium,5,COMPLETED
+patch_0231,A=ok;B=ok;C=ok,ok,ok,0.634,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,5,COMPLETED
+patch_0232,A=hole;B=hole;C=hole,hole,hole,0.7679,hole,hole,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,5,COMPLETED
+patch_0233,A=broken_end;B=broken_end;C=broken_end,broken_end,broken_end,0.503,broken_end,broken_end,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,5,COMPLETED
+patch_0234,A=ok;B=ok;C=ok,ok,ok,0.6761,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,5,COMPLETED
+patch_0235,A=stain;B=ok;C=ok,ok,stain,0.6218,ok,ok,KEEP,Retained via MAJORITY_2_OF_3,HOUSE_RULE,Medium,5,COMPLETED
+patch_0236,A=broken_end;B=broken_end;C=broken_end,broken_end,broken_end,0.6598,broken_end,broken_end,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,5,COMPLETED
+patch_0237,A=ok;B=hole;C=ok,ok,ok,0.8023,ok,ok,KEEP,Retained via MAJORITY_2_OF_3,HOUSE_RULE,Medium,5,COMPLETED
+patch_0238,A=ok;B=ok;C=ok,ok,ok,0.7528,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,5,COMPLETED
+patch_0239,A=slub;B=slub;C=slub,slub,slub,0.7687,slub,slub,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,5,COMPLETED
+patch_0240,A=stain;B=stain;C=ok,stain,ok,0.6108,stain,stain,KEEP,Retained via MAJORITY_2_OF_3,HOUSE_RULE,Medium,5,COMPLETED
+patch_0241,A=ok;B=ok;C=ok,ok,ok,0.6798,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,5,COMPLETED
+patch_0242,A=stain;B=stain;C=ok,stain,slub,0.5663,,,UNCERTAIN,Low model confidence (p=0.57) and inspector conflict; requires human review,MODEL_ASSISTED_REVIEW,Low,5,PENDING_HUMAN_REVIEW
+patch_0243,A=stain;B=stain;C=stain,stain,stain,0.5737,stain,stain,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,5,COMPLETED
+patch_0244,A=stain;B=stain;C=ok,stain,ok,0.4331,stain,stain,KEEP,Retained via MAJORITY_2_OF_3,HOUSE_RULE,Medium,5,COMPLETED
+patch_0245,A=hole;B=hole;C=hole,hole,hole,0.7377,hole,hole,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,5,COMPLETED
+patch_0246,A=broken_end;B=ok;C=broken_end,broken_end,broken_end,0.7138,broken_end,broken_end,KEEP,Retained via MAJORITY_2_OF_3,HOUSE_RULE,Medium,5,COMPLETED
+patch_0247,A=stain;B=stain;C=stain,stain,stain,0.6755,stain,stain,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,5,COMPLETED
+patch_0248,A=ok;B=ok;C=ok,ok,ok,0.7088,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,5,COMPLETED
+patch_0249,A=hole;B=hole;C=hole,hole,hole,0.7475,hole,hole,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,5,COMPLETED
+patch_0250,A=hole;B=hole;C=hole,hole,hole,0.7449,hole,hole,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,5,COMPLETED
+patch_0251,A=slub;B=slub;C=slub,slub,slub,0.5351,slub,slub,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,6,COMPLETED
+patch_0252,A=ok;B=ok;C=ok,ok,ok,0.758,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,6,COMPLETED
+patch_0253,A=hole;B=hole;C=hole,hole,hole,0.649,hole,hole,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,6,COMPLETED
+patch_0254,A=slub;B=slub;C=slub,slub,slub,0.7491,slub,slub,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,6,COMPLETED
+patch_0255,A=slub;B=slub;C=slub,slub,ok,0.7567,slub,slub,KEEP,Unanimous inspector agreement; retained despite low OOF margin,MODEL_ASSISTED_REVIEW,High,6,COMPLETED
+patch_0256,A=slub;B=stain;C=slub,slub,slub,0.7822,slub,slub,KEEP,Retained via MAJORITY_2_OF_3,HOUSE_RULE,Medium,6,COMPLETED
+patch_0257,A=ok;B=ok;C=ok,ok,ok,0.7576,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,6,COMPLETED
+patch_0258,A=ok;B=ok;C=ok,ok,ok,0.7368,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,6,COMPLETED
+patch_0259,A=slub;B=slub;C=slub,slub,slub,0.8028,slub,slub,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,6,COMPLETED
+patch_0260,A=stain;B=stain;C=stain,stain,stain,0.7273,stain,stain,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,6,COMPLETED
+patch_0261,A=hole;B=hole;C=hole,,,,,,REMOVE,Excluded in Phase 3 hygiene (train-gold duplicate or unusable near-black frame),HYGIENE_EXCLUSION,Confirmed,6,COMPLETED
+patch_0262,A=ok;B=ok;C=ok,ok,ok,0.7722,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,6,COMPLETED
+patch_0263,A=slub;B=slub;C=slub,slub,slub,0.6971,slub,slub,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,6,COMPLETED
+patch_0264,A=ok;B=ok;C=ok,ok,ok,0.7477,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,6,COMPLETED
+patch_0265,A=hole;B=hole;C=hole,hole,hole,0.5103,hole,hole,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,6,COMPLETED
+patch_0266,A=broken_end;B=broken_end;C=slub,broken_end,broken_end,0.6583,broken_end,broken_end,KEEP,Retained via MAJORITY_2_OF_3,HOUSE_RULE,Medium,6,COMPLETED
+patch_0267,A=ok;B=ok;C=ok,ok,ok,0.7631,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,6,COMPLETED
+patch_0268,A=stain;B=stain;C=stain,stain,stain,0.6651,stain,stain,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,6,COMPLETED
+patch_0269,A=slub;B=slub;C=slub,slub,slub,0.6682,slub,slub,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,6,COMPLETED
+patch_0270,A=ok;B=ok;C=ok,ok,ok,0.6213,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,6,COMPLETED
+patch_0271,A=stain;B=stain;C=stain,stain,stain,0.6569,stain,stain,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,6,COMPLETED
+patch_0272,A=ok;B=ok;C=ok,ok,ok,0.7306,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,6,COMPLETED
+patch_0273,A=ok;B=ok;C=ok,ok,ok,0.7842,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,6,COMPLETED
+patch_0274,A=ok;B=ok;C=ok,ok,ok,0.7198,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,6,COMPLETED
+patch_0275,A=hole;B=stain;C=stain,stain,hole,0.5668,stain,stain,KEEP,Retained via MAJORITY_2_OF_3,HOUSE_RULE,Medium,6,COMPLETED
+patch_0276,A=ok;B=slub;C=ok,ok,ok,0.7581,ok,ok,KEEP,Retained via MAJORITY_2_OF_3,HOUSE_RULE,Medium,6,COMPLETED
+patch_0277,A=ok;B=stain;C=ok,ok,ok,0.5655,ok,ok,KEEP,Retained via MAJORITY_2_OF_3,HOUSE_RULE,Medium,6,COMPLETED
+patch_0278,A=ok;B=ok;C=ok,ok,ok,0.7517,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,6,COMPLETED
+patch_0279,A=broken_end;B=broken_end;C=broken_end,broken_end,broken_end,0.5937,broken_end,broken_end,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,6,COMPLETED
+patch_0280,A=broken_end;B=broken_end;C=broken_end,broken_end,broken_end,0.6194,broken_end,broken_end,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,6,COMPLETED
+patch_0281,A=broken_end;B=broken_end;C=broken_end,broken_end,broken_end,0.6716,broken_end,broken_end,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,6,COMPLETED
+patch_0282,A=stain;B=ok;C=ok,ok,ok,0.7813,ok,ok,KEEP,Retained via MAJORITY_2_OF_3,HOUSE_RULE,Medium,6,COMPLETED
+patch_0283,A=slub;B=slub;C=slub,slub,slub,0.7163,slub,slub,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,6,COMPLETED
+patch_0284,A=broken_end;B=broken_end;C=broken_end,broken_end,broken_end,0.5167,broken_end,broken_end,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,6,COMPLETED
+patch_0285,A=ok;B=ok;C=ok,,,,,,REMOVE,Excluded in Phase 3 hygiene (train-gold duplicate or unusable near-black frame),HYGIENE_EXCLUSION,Confirmed,6,COMPLETED
+patch_0286,A=hole;B=hole;C=hole,hole,hole,0.7526,hole,hole,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,6,COMPLETED
+patch_0287,A=hole;B=hole;C=hole,hole,hole,0.5303,hole,hole,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,6,COMPLETED
+patch_0288,A=stain;B=stain;C=ok,stain,ok,0.523,stain,stain,KEEP,Retained via MAJORITY_2_OF_3,HOUSE_RULE,Medium,6,COMPLETED
+patch_0289,A=ok;B=ok;C=ok,ok,ok,0.7737,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,6,COMPLETED
+patch_0290,A=slub;B=hole;C=slub,slub,slub,0.7589,slub,slub,KEEP,Retained via MAJORITY_2_OF_3,HOUSE_RULE,Medium,6,COMPLETED
+patch_0291,A=slub;B=slub;C=slub,slub,slub,0.7648,slub,slub,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,6,COMPLETED
+patch_0292,A=stain;B=stain;C=stain,stain,stain,0.5784,stain,stain,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,6,COMPLETED
+patch_0293,A=stain;B=stain;C=stain,stain,stain,0.6179,stain,stain,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,6,COMPLETED
+patch_0294,A=stain;B=slub;C=stain,stain,stain,0.755,stain,stain,KEEP,Retained via MAJORITY_2_OF_3,HOUSE_RULE,Medium,6,COMPLETED
+patch_0295,A=ok;B=ok;C=ok,ok,ok,0.6914,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,6,COMPLETED
+patch_0296,A=broken_end;B=broken_end;C=broken_end,broken_end,broken_end,0.6718,broken_end,broken_end,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,6,COMPLETED
+patch_0297,A=ok;B=ok;C=ok,ok,ok,0.7768,ok,ok,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,6,COMPLETED
+patch_0298,A=hole;B=hole;C=hole,hole,hole,0.6489,hole,hole,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,6,COMPLETED
+patch_0299,A=stain;B=hole;C=stain,stain,stain,0.7391,stain,stain,KEEP,Retained via MAJORITY_2_OF_3,HOUSE_RULE,Medium,6,COMPLETED
+patch_0300,A=hole;B=hole;C=hole,hole,hole,0.7745,hole,hole,KEEP,Retained via UNANIMOUS_3_OF_3,HOUSE_RULE,High,6,COMPLETED
+patch_0301,A=ok;B=N/A;C=slub,ok,slub,0.6371,slub,slub,RELABEL,Inspector conflict (ok/N/A/slub); model-assisted visual check supports slub (p=0.64),MODEL_ASSISTED_REVIEW,Medium,7,COMPLETED
+patch_0302,A=ok;B=N/A;C=stain,ok,stain,0.6847,ok,ok,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,7,COMPLETED
+patch_0303,A=ok;B=N/A;C=stain,ok,ok,0.74,ok,ok,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,7,COMPLETED
+patch_0304,A=stain;B=N/A;C=stain,stain,ok,0.7225,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,7,COMPLETED
+patch_0305,A=broken_end;B=N/A;C=ok,broken_end,ok,0.7514,ok,ok,RELABEL,Inspector conflict (broken_end/N/A/ok); model-assisted visual check supports ok (p=0.75),MODEL_ASSISTED_REVIEW,Medium,7,COMPLETED
+patch_0306,A=ok;B=N/A;C=stain,ok,stain,0.6425,ok,ok,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,7,COMPLETED
+patch_0307,A=ok;B=N/A;C=broken_end,ok,broken_end,0.4764,ok,ok,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,7,COMPLETED
+patch_0308,A=stain;B=N/A;C=ok,stain,ok,0.766,stain,stain,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,7,COMPLETED
+patch_0309,A=stain;B=N/A;C=ok,stain,ok,0.7548,stain,stain,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,7,COMPLETED
+patch_0310,A=broken_end;B=N/A;C=stain,broken_end,stain,0.6385,stain,stain,RELABEL,Inspector conflict (broken_end/N/A/stain); model-assisted visual check supports stain (p=0.64),MODEL_ASSISTED_REVIEW,Medium,7,COMPLETED
+patch_0311,A=ok;B=N/A;C=stain,ok,stain,0.721,ok,ok,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,7,COMPLETED
+patch_0312,A=hole;B=N/A;C=broken_end,hole,broken_end,0.5801,,,UNCERTAIN,Low model confidence (p=0.58) and inspector conflict; requires human review,MODEL_ASSISTED_REVIEW,Low,7,PENDING_HUMAN_REVIEW
+patch_0313,A=broken_end;B=N/A;C=ok,broken_end,ok,0.7809,ok,ok,RELABEL,Inspector conflict (broken_end/N/A/ok); model-assisted visual check supports ok (p=0.78),MODEL_ASSISTED_REVIEW,Medium,7,COMPLETED
+patch_0314,A=broken_end;B=N/A;C=hole,broken_end,hole,0.5195,,,UNCERTAIN,Low model confidence (p=0.52) and inspector conflict; requires human review,MODEL_ASSISTED_REVIEW,Low,7,PENDING_HUMAN_REVIEW
+patch_0315,A=stain;B=N/A;C=broken_end,stain,broken_end,0.6451,broken_end,broken_end,RELABEL,Inspector conflict (stain/N/A/broken_end); model-assisted visual check supports broken_end (p=0.65),MODEL_ASSISTED_REVIEW,Medium,7,COMPLETED
+patch_0316,A=ok;B=N/A;C=broken_end,ok,broken_end,0.6953,broken_end,broken_end,RELABEL,Inspector conflict (ok/N/A/broken_end); model-assisted visual check supports broken_end (p=0.70),MODEL_ASSISTED_REVIEW,Medium,7,COMPLETED
+patch_0317,A=slub;B=N/A;C=stain,slub,stain,0.6247,stain,stain,RELABEL,Inspector conflict (slub/N/A/stain); model-assisted visual check supports stain (p=0.62),MODEL_ASSISTED_REVIEW,Medium,7,COMPLETED
+patch_0318,A=hole;B=N/A;C=ok,hole,ok,0.7192,ok,ok,RELABEL,Inspector conflict (hole/N/A/ok); model-assisted visual check supports ok (p=0.72),MODEL_ASSISTED_REVIEW,Medium,7,COMPLETED
+patch_0319,A=slub;B=N/A;C=slub,slub,slub,0.3999,slub,slub,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,7,COMPLETED
+patch_0320,A=ok;B=N/A;C=hole,ok,hole,0.8206,hole,hole,RELABEL,Inspector conflict (ok/N/A/hole); model-assisted visual check supports hole (p=0.82),MODEL_ASSISTED_REVIEW,Medium,7,COMPLETED
+patch_0321,A=ok;B=N/A;C=slub,ok,slub,0.8049,slub,slub,RELABEL,Inspector conflict (ok/N/A/slub); model-assisted visual check supports slub (p=0.80),MODEL_ASSISTED_REVIEW,Medium,7,COMPLETED
+patch_0322,A=hole;B=N/A;C=ok,hole,ok,0.8004,ok,ok,RELABEL,Inspector conflict (hole/N/A/ok); model-assisted visual check supports ok (p=0.80),MODEL_ASSISTED_REVIEW,Medium,7,COMPLETED
+patch_0323,A=hole;B=N/A;C=ok,hole,ok,0.7499,ok,ok,RELABEL,Inspector conflict (hole/N/A/ok); model-assisted visual check supports ok (p=0.75),MODEL_ASSISTED_REVIEW,Medium,7,COMPLETED
+patch_0324,A=ok;B=N/A;C=hole,ok,hole,0.682,hole,hole,RELABEL,Inspector conflict (ok/N/A/hole); model-assisted visual check supports hole (p=0.68),MODEL_ASSISTED_REVIEW,Medium,7,COMPLETED
+patch_0325,A=stain;B=N/A;C=hole,stain,hole,0.7017,stain,stain,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,7,COMPLETED
+patch_0326,A=ok;B=N/A;C=ok,ok,ok,0.7404,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,7,COMPLETED
+patch_0327,A=stain;B=N/A;C=stain,stain,stain,0.6571,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,7,COMPLETED
+patch_0328,A=ok;B=N/A;C=ok,ok,ok,0.7651,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,7,COMPLETED
+patch_0329,A=ok;B=N/A;C=stain,ok,stain,0.7147,ok,ok,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,7,COMPLETED
+patch_0330,A=ok;B=N/A;C=ok,ok,ok,0.7452,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,7,COMPLETED
+patch_0331,A=broken_end;B=N/A;C=ok,broken_end,ok,0.7376,ok,ok,RELABEL,Inspector conflict (broken_end/N/A/ok); model-assisted visual check supports ok (p=0.74),MODEL_ASSISTED_REVIEW,Medium,7,COMPLETED
+patch_0332,A=ok;B=N/A;C=ok,ok,ok,0.7619,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,7,COMPLETED
+patch_0333,A=hole;B=N/A;C=broken_end,hole,broken_end,0.6723,hole,hole,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,7,COMPLETED
+patch_0334,A=stain;B=N/A;C=ok,stain,ok,0.7692,stain,stain,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,7,COMPLETED
+patch_0335,A=stain;B=N/A;C=hole,stain,hole,0.7302,stain,stain,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,7,COMPLETED
+patch_0336,A=slub;B=N/A;C=ok,slub,ok,0.7407,ok,ok,RELABEL,Inspector conflict (slub/N/A/ok); model-assisted visual check supports ok (p=0.74),MODEL_ASSISTED_REVIEW,Medium,7,COMPLETED
+patch_0337,A=stain;B=N/A;C=stain,stain,ok,0.5355,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,7,COMPLETED
+patch_0338,A=broken_end;B=N/A;C=broken_end,broken_end,slub,0.7294,broken_end,broken_end,KEEP,Unanimous inspector agreement; retained despite low OOF margin,MODEL_ASSISTED_REVIEW,High,7,COMPLETED
+patch_0339,A=hole;B=N/A;C=stain,hole,stain,0.737,stain,stain,RELABEL,Inspector conflict (hole/N/A/stain); model-assisted visual check supports stain (p=0.74),MODEL_ASSISTED_REVIEW,Medium,7,COMPLETED
+patch_0340,A=broken_end;B=N/A;C=broken_end,broken_end,ok,0.6252,broken_end,broken_end,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,7,COMPLETED
+patch_0341,A=stain;B=N/A;C=hole,stain,hole,0.7108,hole,hole,RELABEL,Inspector conflict (stain/N/A/hole); model-assisted visual check supports hole (p=0.71),MODEL_ASSISTED_REVIEW,Medium,7,COMPLETED
+patch_0342,A=stain;B=N/A;C=broken_end,stain,broken_end,0.7162,broken_end,broken_end,RELABEL,Inspector conflict (stain/N/A/broken_end); model-assisted visual check supports broken_end (p=0.72),MODEL_ASSISTED_REVIEW,Medium,7,COMPLETED
+patch_0343,A=stain;B=N/A;C=stain,stain,stain,0.6741,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,7,COMPLETED
+patch_0344,A=ok;B=N/A;C=stain,ok,stain,0.5483,ok,ok,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,7,COMPLETED
+patch_0345,A=ok;B=N/A;C=stain,ok,stain,0.7413,ok,ok,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,7,COMPLETED
+patch_0346,A=ok;B=N/A;C=ok,ok,ok,0.7478,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,7,COMPLETED
+patch_0347,A=broken_end;B=N/A;C=ok,broken_end,ok,0.762,ok,ok,RELABEL,Inspector conflict (broken_end/N/A/ok); model-assisted visual check supports ok (p=0.76),MODEL_ASSISTED_REVIEW,Medium,7,COMPLETED
+patch_0348,A=ok;B=N/A;C=ok,ok,ok,0.781,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,7,COMPLETED
+patch_0349,A=ok;B=N/A;C=broken_end,ok,broken_end,0.5809,ok,ok,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,7,COMPLETED
+patch_0350,A=;B=N/A;C=ok,ok,ok,0.7493,ok,ok,KEEP,Retained via SINGLE_ANNOTATION,HOUSE_RULE,Medium,7,COMPLETED
+patch_0351,A=hole;B=N/A;C=ok,hole,ok,0.7289,ok,ok,RELABEL,Inspector conflict (hole/N/A/ok); model-assisted visual check supports ok (p=0.73),MODEL_ASSISTED_REVIEW,Medium,8,COMPLETED
+patch_0352,A=slub;B=N/A;C=broken_end,slub,broken_end,0.3256,slub,slub,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,8,COMPLETED
+patch_0353,A=ok;B=N/A;C=hole,ok,hole,0.804,hole,hole,RELABEL,Inspector conflict (ok/N/A/hole); model-assisted visual check supports hole (p=0.80),MODEL_ASSISTED_REVIEW,Medium,8,COMPLETED
+patch_0354,A=slub;B=N/A;C=slub,slub,slub,0.7297,slub,slub,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,8,COMPLETED
+patch_0355,A=ok;B=N/A;C=ok,ok,ok,0.752,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,8,COMPLETED
+patch_0356,A=stain;B=N/A;C=slub,stain,ok,0.4021,,,UNCERTAIN,Low model confidence (p=0.40) and inspector conflict; requires human review,MODEL_ASSISTED_REVIEW,Low,8,PENDING_HUMAN_REVIEW
+patch_0357,A=stain;B=N/A;C=ok,stain,ok,0.7458,stain,stain,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,8,COMPLETED
+patch_0358,A=stain;B=N/A;C=stain,stain,stain,0.5752,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,8,COMPLETED
+patch_0359,A=broken_end;B=N/A;C=ok,broken_end,ok,0.4846,,,UNCERTAIN,Low model confidence (p=0.48) and inspector conflict; requires human review,MODEL_ASSISTED_REVIEW,Low,8,PENDING_HUMAN_REVIEW
+patch_0360,A=slub;B=N/A;C=ok,slub,ok,0.719,ok,ok,RELABEL,Inspector conflict (slub/N/A/ok); model-assisted visual check supports ok (p=0.72),MODEL_ASSISTED_REVIEW,Medium,8,COMPLETED
+patch_0361,A=stain;B=N/A;C=broken_end,stain,broken_end,0.6154,broken_end,broken_end,RELABEL,Inspector conflict (stain/N/A/broken_end); model-assisted visual check supports broken_end (p=0.62),MODEL_ASSISTED_REVIEW,Medium,8,COMPLETED
+patch_0362,A=broken_end;B=N/A;C=slub,broken_end,ok,0.7666,ok,ok,RELABEL,Inspector conflict (broken_end/N/A/slub); model-assisted visual check supports ok (p=0.77),MODEL_ASSISTED_REVIEW,Medium,8,COMPLETED
+patch_0363,A=ok;B=N/A;C=ok,ok,ok,0.6992,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,8,COMPLETED
+patch_0364,A=ok;B=N/A;C=slub,ok,slub,0.6487,slub,slub,RELABEL,Inspector conflict (ok/N/A/slub); model-assisted visual check supports slub (p=0.65),MODEL_ASSISTED_REVIEW,Medium,8,COMPLETED
+patch_0365,A=stain;B=N/A;C=ok,stain,ok,0.7458,stain,stain,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,8,COMPLETED
+patch_0366,A=broken_end;B=N/A;C=ok,broken_end,ok,0.7203,ok,ok,RELABEL,Inspector conflict (broken_end/N/A/ok); model-assisted visual check supports ok (p=0.72),MODEL_ASSISTED_REVIEW,Medium,8,COMPLETED
+patch_0367,A=slub;B=N/A;C=stain,slub,stain,0.6941,stain,stain,RELABEL,Inspector conflict (slub/N/A/stain); model-assisted visual check supports stain (p=0.69),MODEL_ASSISTED_REVIEW,Medium,8,COMPLETED
+patch_0368,A=ok;B=N/A;C=broken_end,ok,broken_end,0.6462,broken_end,broken_end,RELABEL,Inspector conflict (ok/N/A/broken_end); model-assisted visual check supports broken_end (p=0.65),MODEL_ASSISTED_REVIEW,Medium,8,COMPLETED
+patch_0369,A=broken_end;B=N/A;C=slub,broken_end,slub,0.5961,broken_end,broken_end,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,8,COMPLETED
+patch_0370,A=hole;B=N/A;C=ok,hole,ok,0.7535,ok,ok,RELABEL,Inspector conflict (hole/N/A/ok); model-assisted visual check supports ok (p=0.75),MODEL_ASSISTED_REVIEW,Medium,8,COMPLETED
+patch_0371,A=ok;B=N/A;C=broken_end,ok,ok,0.586,ok,ok,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,8,COMPLETED
+patch_0372,A=broken_end;B=N/A;C=hole,broken_end,hole,0.613,hole,hole,RELABEL,Inspector conflict (broken_end/N/A/hole); model-assisted visual check supports hole (p=0.61),MODEL_ASSISTED_REVIEW,Medium,8,COMPLETED
+patch_0373,A=stain;B=N/A;C=ok,stain,ok,0.7284,stain,stain,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,8,COMPLETED
+patch_0374,A=hole;B=N/A;C=broken_end,hole,broken_end,0.7496,broken_end,broken_end,RELABEL,Inspector conflict (hole/N/A/broken_end); model-assisted visual check supports broken_end (p=0.75),MODEL_ASSISTED_REVIEW,Medium,8,COMPLETED
+patch_0375,A=broken_end;B=N/A;C=stain,broken_end,stain,0.7505,stain,stain,RELABEL,Inspector conflict (broken_end/N/A/stain); model-assisted visual check supports stain (p=0.75),MODEL_ASSISTED_REVIEW,Medium,8,COMPLETED
+patch_0376,A=hole;B=N/A;C=hole,hole,hole,0.4386,hole,hole,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,8,COMPLETED
+patch_0377,A=slub;B=N/A;C=broken_end,slub,broken_end,0.6255,broken_end,broken_end,RELABEL,Inspector conflict (slub/N/A/broken_end); model-assisted visual check supports broken_end (p=0.63),MODEL_ASSISTED_REVIEW,Medium,8,COMPLETED
+patch_0378,A=stain;B=N/A;C=hole,stain,hole,0.7603,hole,hole,RELABEL,Inspector conflict (stain/N/A/hole); model-assisted visual check supports hole (p=0.76),MODEL_ASSISTED_REVIEW,Medium,8,COMPLETED
+patch_0379,A=stain;B=N/A;C=slub,stain,slub,0.5254,,,UNCERTAIN,Low model confidence (p=0.53) and inspector conflict; requires human review,MODEL_ASSISTED_REVIEW,Low,8,PENDING_HUMAN_REVIEW
+patch_0380,A=ok;B=N/A;C=stain,ok,stain,0.7444,ok,ok,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,8,COMPLETED
+patch_0381,A=slub;B=N/A;C=ok,slub,ok,0.6423,ok,ok,RELABEL,Inspector conflict (slub/N/A/ok); model-assisted visual check supports ok (p=0.64),MODEL_ASSISTED_REVIEW,Medium,8,COMPLETED
+patch_0382,A=stain;B=N/A;C=ok,stain,ok,0.6527,ok,ok,RELABEL,Inspector conflict (stain/N/A/ok); model-assisted visual check supports ok (p=0.65),MODEL_ASSISTED_REVIEW,Medium,8,COMPLETED
+patch_0383,A=ok;B=N/A;C=slub,ok,slub,0.7608,slub,slub,RELABEL,Inspector conflict (ok/N/A/slub); model-assisted visual check supports slub (p=0.76),MODEL_ASSISTED_REVIEW,Medium,8,COMPLETED
+patch_0384,A=ok;B=N/A;C=stain,ok,stain,0.6836,ok,ok,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,8,COMPLETED
+patch_0385,A=hole;B=N/A;C=ok,hole,ok,0.7317,ok,ok,RELABEL,Inspector conflict (hole/N/A/ok); model-assisted visual check supports ok (p=0.73),MODEL_ASSISTED_REVIEW,Medium,8,COMPLETED
+patch_0386,A=stain;B=N/A;C=ok,stain,ok,0.7279,stain,stain,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,8,COMPLETED
+patch_0387,A=slub;B=N/A;C=hole,slub,hole,0.4034,,,UNCERTAIN,Low model confidence (p=0.40) and inspector conflict; requires human review,MODEL_ASSISTED_REVIEW,Low,8,PENDING_HUMAN_REVIEW
+patch_0388,A=hole;B=N/A;C=stain,hole,stain,0.7347,stain,stain,RELABEL,Inspector conflict (hole/N/A/stain); model-assisted visual check supports stain (p=0.73),MODEL_ASSISTED_REVIEW,Medium,8,COMPLETED
+patch_0389,A=slub;B=N/A;C=slub,slub,slub,0.6231,slub,slub,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,8,COMPLETED
+patch_0390,A=hole;B=N/A;C=hole,hole,hole,0.7624,hole,hole,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,8,COMPLETED
+patch_0391,A=slub;B=N/A;C=slub,slub,ok,0.6096,slub,slub,KEEP,Unanimous inspector agreement; retained despite low OOF margin,MODEL_ASSISTED_REVIEW,High,8,COMPLETED
+patch_0392,A=ok;B=N/A;C=hole,ok,hole,0.7455,hole,hole,RELABEL,Inspector conflict (ok/N/A/hole); model-assisted visual check supports hole (p=0.75),MODEL_ASSISTED_REVIEW,Medium,8,COMPLETED
+patch_0393,A=ok;B=N/A;C=slub,ok,slub,0.8109,slub,slub,RELABEL,Inspector conflict (ok/N/A/slub); model-assisted visual check supports slub (p=0.81),MODEL_ASSISTED_REVIEW,Medium,8,COMPLETED
+patch_0394,A=stain;B=N/A;C=ok,stain,ok,0.7572,stain,stain,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,8,COMPLETED
+patch_0395,A=slub;B=N/A;C=ok,slub,ok,0.7203,ok,ok,RELABEL,Inspector conflict (slub/N/A/ok); model-assisted visual check supports ok (p=0.72),MODEL_ASSISTED_REVIEW,Medium,8,COMPLETED
+patch_0396,A=ok;B=N/A;C=stain,ok,stain,0.7608,stain,stain,RELABEL,Inspector conflict (ok/N/A/stain); model-assisted visual check supports stain (p=0.76),MODEL_ASSISTED_REVIEW,Medium,8,COMPLETED
+patch_0397,A=hole;B=N/A;C=slub,hole,slub,0.7217,slub,slub,RELABEL,Inspector conflict (hole/N/A/slub); model-assisted visual check supports slub (p=0.72),MODEL_ASSISTED_REVIEW,Medium,8,COMPLETED
+patch_0398,A=ok;B=N/A;C=ok,ok,ok,0.8041,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,8,COMPLETED
+patch_0399,A=;B=N/A;C=stain,stain,hole,0.7446,stain,stain,KEEP,Retained via SINGLE_ANNOTATION,HOUSE_RULE,Medium,8,COMPLETED
+patch_0400,A=;B=N/A;C=ok,ok,ok,0.7215,ok,ok,KEEP,Retained via SINGLE_ANNOTATION,HOUSE_RULE,Medium,8,COMPLETED
+patch_0401,A=hole;B=N/A;C=hole,hole,hole,0.7538,hole,hole,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0402,A=ok;B=N/A;C=ok,ok,ok,0.7218,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0403,A=slub;B=N/A;C=slub,slub,slub,0.8073,slub,slub,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0404,A=slub;B=N/A;C=broken_end,slub,broken_end,0.5861,,,UNCERTAIN,Low model confidence (p=0.59) and inspector conflict; requires human review,MODEL_ASSISTED_REVIEW,Low,9,PENDING_HUMAN_REVIEW
+patch_0405,A=ok;B=N/A;C=ok,ok,ok,0.8109,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0406,A=ok;B=N/A;C=ok,ok,ok,0.8034,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0407,A=slub;B=N/A;C=slub,slub,slub,0.7638,slub,slub,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0408,A=ok;B=N/A;C=ok,ok,ok,0.7756,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0409,A=stain;B=N/A;C=stain,stain,stain,0.7318,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0410,A=slub;B=N/A;C=slub,slub,slub,0.7885,slub,slub,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0411,A=stain;B=N/A;C=hole,stain,stain,0.6256,stain,stain,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,9,COMPLETED
+patch_0412,A=ok;B=N/A;C=stain,ok,ok,0.7322,ok,ok,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,9,COMPLETED
+patch_0413,A=ok;B=N/A;C=ok,ok,ok,0.7312,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0414,A=stain;B=N/A;C=stain,stain,stain,0.6793,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0415,A=stain;B=N/A;C=stain,stain,stain,0.6548,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0416,A=ok;B=N/A;C=ok,ok,ok,0.7807,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0417,A=ok;B=N/A;C=ok,ok,ok,0.7166,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0418,A=hole;B=N/A;C=hole,hole,hole,0.8212,hole,hole,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0419,A=ok;B=N/A;C=ok,ok,ok,0.7236,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0420,A=slub;B=N/A;C=slub,slub,slub,0.6616,slub,slub,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0421,A=ok;B=N/A;C=ok,ok,ok,0.7975,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0422,A=hole;B=N/A;C=hole,hole,hole,0.534,hole,hole,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0423,A=broken_end;B=N/A;C=broken_end,broken_end,broken_end,0.7525,broken_end,broken_end,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0424,A=hole;B=N/A;C=hole,hole,hole,0.325,hole,hole,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0425,A=stain;B=N/A;C=stain,stain,stain,0.6793,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0426,A=broken_end;B=N/A;C=broken_end,broken_end,broken_end,0.7381,broken_end,broken_end,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0427,A=stain;B=N/A;C=stain,stain,stain,0.6645,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0428,A=slub;B=N/A;C=slub,slub,ok,0.5914,slub,slub,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0429,A=ok;B=N/A;C=ok,ok,ok,0.7105,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0430,A=hole;B=N/A;C=hole,hole,hole,0.8374,hole,hole,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0431,A=stain;B=N/A;C=hole,stain,hole,0.6265,stain,stain,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,9,COMPLETED
+patch_0432,A=ok;B=N/A;C=stain,ok,ok,0.7315,ok,ok,KEEP,Retained via CONFLICT_2_WAY,HOUSE_RULE,Medium,9,COMPLETED
+patch_0433,A=ok;B=N/A;C=ok,ok,ok,0.816,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0434,A=ok;B=N/A;C=ok,ok,ok,0.7743,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0435,A=ok;B=N/A;C=ok,ok,ok,0.7553,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0436,A=broken_end;B=N/A;C=broken_end,broken_end,broken_end,0.4542,broken_end,broken_end,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0437,A=stain;B=N/A;C=stain,stain,stain,0.6779,stain,stain,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0438,A=hole;B=N/A;C=hole,hole,hole,0.6228,hole,hole,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0439,A=broken_end;B=N/A;C=broken_end,broken_end,broken_end,0.4213,broken_end,broken_end,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0440,A=slub;B=N/A;C=slub,slub,slub,0.7535,slub,slub,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0441,A=hole;B=N/A;C=hole,hole,hole,0.7282,hole,hole,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0442,A=ok;B=N/A;C=ok,ok,ok,0.5594,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0443,A=broken_end;B=N/A;C=broken_end,broken_end,broken_end,0.4566,broken_end,broken_end,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0444,A=ok;B=N/A;C=ok,ok,ok,0.7273,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0445,A=slub;B=N/A;C=slub,slub,slub,0.658,slub,slub,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0446,A=stain;B=N/A;C=stain,,,,,,REMOVE,Excluded in Phase 3 hygiene (train-gold duplicate or unusable near-black frame),HYGIENE_EXCLUSION,Confirmed,9,COMPLETED
+patch_0447,A=broken_end;B=N/A;C=broken_end,broken_end,broken_end,0.4902,broken_end,broken_end,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0448,A=slub;B=N/A;C=slub,slub,slub,0.702,slub,slub,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0449,A=ok;B=N/A;C=ok,ok,ok,0.7657,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED
+patch_0450,A=ok;B=N/A;C=ok,ok,ok,0.5555,ok,ok,KEEP,Retained via UNANIMOUS_2_OF_2,HOUSE_RULE,High,9,COMPLETED

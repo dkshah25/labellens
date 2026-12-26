@@ -1,0 +1,4 @@
+pair,n,agree,pct_agree,cohen_kappa
+A_vs_B,300,255,85.0,0.798
+A_vs_C,299,194,64.88,0.5384
+B_vs_C,150,121,80.67,0.7437

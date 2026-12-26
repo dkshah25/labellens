@@ -1,0 +1,17 @@
+{
+  "total_images": 450,
+  "action_counts": {
+    "KEEP": 386,
+    "RELABEL": 47,
+    "REMOVE": 9,
+    "UNCERTAIN": 8
+  },
+  "clean_labels_count": 433,
+  "class_distribution_clean": {
+    "ok": 179,
+    "stain": 90,
+    "hole": 58,
+    "slub": 55,
+    "broken_end": 51
+  }
+}

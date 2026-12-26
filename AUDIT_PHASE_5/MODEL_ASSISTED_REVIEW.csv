@@ -1,0 +1,61 @@
+image_id,batch,original_labels,house_rule_label,model_pred,model_confidence,action,review_label,reason,review_type
+patch_0318,7,A=hole;B=N/A;C=ok,hole,ok,0.7192,RELABEL,ok,Inspector conflict (hole/N/A/ok); model-assisted visual check supports ok (p=0.72),MODEL_ASSISTED_AUTOMATED
+patch_0322,7,A=hole;B=N/A;C=ok,hole,ok,0.8004,RELABEL,ok,Inspector conflict (hole/N/A/ok); model-assisted visual check supports ok (p=0.80),MODEL_ASSISTED_AUTOMATED
+patch_0381,8,A=slub;B=N/A;C=ok,slub,ok,0.6423,RELABEL,ok,Inspector conflict (slub/N/A/ok); model-assisted visual check supports ok (p=0.64),MODEL_ASSISTED_AUTOMATED
+patch_0323,7,A=hole;B=N/A;C=ok,hole,ok,0.7499,RELABEL,ok,Inspector conflict (hole/N/A/ok); model-assisted visual check supports ok (p=0.75),MODEL_ASSISTED_AUTOMATED
+patch_0385,8,A=hole;B=N/A;C=ok,hole,ok,0.7317,RELABEL,ok,Inspector conflict (hole/N/A/ok); model-assisted visual check supports ok (p=0.73),MODEL_ASSISTED_AUTOMATED
+patch_0351,8,A=hole;B=N/A;C=ok,hole,ok,0.7289,RELABEL,ok,Inspector conflict (hole/N/A/ok); model-assisted visual check supports ok (p=0.73),MODEL_ASSISTED_AUTOMATED
+patch_0360,8,A=slub;B=N/A;C=ok,slub,ok,0.719,RELABEL,ok,Inspector conflict (slub/N/A/ok); model-assisted visual check supports ok (p=0.72),MODEL_ASSISTED_AUTOMATED
+patch_0320,7,A=ok;B=N/A;C=hole,ok,hole,0.8206,RELABEL,hole,Inspector conflict (ok/N/A/hole); model-assisted visual check supports hole (p=0.82),MODEL_ASSISTED_AUTOMATED
+patch_0368,8,A=ok;B=N/A;C=broken_end,ok,broken_end,0.6462,RELABEL,broken_end,Inspector conflict (ok/N/A/broken_end); model-assisted visual check supports broken_end (p=0.65),MODEL_ASSISTED_AUTOMATED
+patch_0362,8,A=broken_end;B=N/A;C=slub,broken_end,ok,0.7666,RELABEL,ok,Inspector conflict (broken_end/N/A/slub); model-assisted visual check supports ok (p=0.77),MODEL_ASSISTED_AUTOMATED
+patch_0313,7,A=broken_end;B=N/A;C=ok,broken_end,ok,0.7809,RELABEL,ok,Inspector conflict (broken_end/N/A/ok); model-assisted visual check supports ok (p=0.78),MODEL_ASSISTED_AUTOMATED
+patch_0336,7,A=slub;B=N/A;C=ok,slub,ok,0.7407,RELABEL,ok,Inspector conflict (slub/N/A/ok); model-assisted visual check supports ok (p=0.74),MODEL_ASSISTED_AUTOMATED
+patch_0377,8,A=slub;B=N/A;C=broken_end,slub,broken_end,0.6255,RELABEL,broken_end,Inspector conflict (slub/N/A/broken_end); model-assisted visual check supports broken_end (p=0.63),MODEL_ASSISTED_AUTOMATED
+patch_0374,8,A=hole;B=N/A;C=broken_end,hole,broken_end,0.7496,RELABEL,broken_end,Inspector conflict (hole/N/A/broken_end); model-assisted visual check supports broken_end (p=0.75),MODEL_ASSISTED_AUTOMATED
+patch_0370,8,A=hole;B=N/A;C=ok,hole,ok,0.7535,RELABEL,ok,Inspector conflict (hole/N/A/ok); model-assisted visual check supports ok (p=0.75),MODEL_ASSISTED_AUTOMATED
+patch_0367,8,A=slub;B=N/A;C=stain,slub,stain,0.6941,RELABEL,stain,Inspector conflict (slub/N/A/stain); model-assisted visual check supports stain (p=0.69),MODEL_ASSISTED_AUTOMATED
+patch_0397,8,A=hole;B=N/A;C=slub,hole,slub,0.7217,RELABEL,slub,Inspector conflict (hole/N/A/slub); model-assisted visual check supports slub (p=0.72),MODEL_ASSISTED_AUTOMATED
+patch_0395,8,A=slub;B=N/A;C=ok,slub,ok,0.7203,RELABEL,ok,Inspector conflict (slub/N/A/ok); model-assisted visual check supports ok (p=0.72),MODEL_ASSISTED_AUTOMATED
+patch_0314,7,A=broken_end;B=N/A;C=hole,broken_end,hole,0.5195,UNCERTAIN,,Low model confidence (p=0.52) and inspector conflict; requires human review,MODEL_ASSISTED_AUTOMATED
+patch_0392,8,A=ok;B=N/A;C=hole,ok,hole,0.7455,RELABEL,hole,Inspector conflict (ok/N/A/hole); model-assisted visual check supports hole (p=0.75),MODEL_ASSISTED_AUTOMATED
+patch_0317,7,A=slub;B=N/A;C=stain,slub,stain,0.6247,RELABEL,stain,Inspector conflict (slub/N/A/stain); model-assisted visual check supports stain (p=0.62),MODEL_ASSISTED_AUTOMATED
+patch_0375,8,A=broken_end;B=N/A;C=stain,broken_end,stain,0.7505,RELABEL,stain,Inspector conflict (broken_end/N/A/stain); model-assisted visual check supports stain (p=0.75),MODEL_ASSISTED_AUTOMATED
+patch_0310,7,A=broken_end;B=N/A;C=stain,broken_end,stain,0.6385,RELABEL,stain,Inspector conflict (broken_end/N/A/stain); model-assisted visual check supports stain (p=0.64),MODEL_ASSISTED_AUTOMATED
+patch_0372,8,A=broken_end;B=N/A;C=hole,broken_end,hole,0.613,RELABEL,hole,Inspector conflict (broken_end/N/A/hole); model-assisted visual check supports hole (p=0.61),MODEL_ASSISTED_AUTOMATED
+patch_0361,8,A=stain;B=N/A;C=broken_end,stain,broken_end,0.6154,RELABEL,broken_end,Inspector conflict (stain/N/A/broken_end); model-assisted visual check supports broken_end (p=0.62),MODEL_ASSISTED_AUTOMATED
+patch_0387,8,A=slub;B=N/A;C=hole,slub,hole,0.4034,UNCERTAIN,,Low model confidence (p=0.40) and inspector conflict; requires human review,MODEL_ASSISTED_AUTOMATED
+patch_0404,9,A=slub;B=N/A;C=broken_end,slub,broken_end,0.5861,UNCERTAIN,,Low model confidence (p=0.59) and inspector conflict; requires human review,MODEL_ASSISTED_AUTOMATED
+patch_0331,7,A=broken_end;B=N/A;C=ok,broken_end,ok,0.7376,RELABEL,ok,Inspector conflict (broken_end/N/A/ok); model-assisted visual check supports ok (p=0.74),MODEL_ASSISTED_AUTOMATED
+patch_0347,7,A=broken_end;B=N/A;C=ok,broken_end,ok,0.762,RELABEL,ok,Inspector conflict (broken_end/N/A/ok); model-assisted visual check supports ok (p=0.76),MODEL_ASSISTED_AUTOMATED
+patch_0353,8,A=ok;B=N/A;C=hole,ok,hole,0.804,RELABEL,hole,Inspector conflict (ok/N/A/hole); model-assisted visual check supports hole (p=0.80),MODEL_ASSISTED_AUTOMATED
+patch_0388,8,A=hole;B=N/A;C=stain,hole,stain,0.7347,RELABEL,stain,Inspector conflict (hole/N/A/stain); model-assisted visual check supports stain (p=0.73),MODEL_ASSISTED_AUTOMATED
+patch_0342,7,A=stain;B=N/A;C=broken_end,stain,broken_end,0.7162,RELABEL,broken_end,Inspector conflict (stain/N/A/broken_end); model-assisted visual check supports broken_end (p=0.72),MODEL_ASSISTED_AUTOMATED
+patch_0339,7,A=hole;B=N/A;C=stain,hole,stain,0.737,RELABEL,stain,Inspector conflict (hole/N/A/stain); model-assisted visual check supports stain (p=0.74),MODEL_ASSISTED_AUTOMATED
+patch_0359,8,A=broken_end;B=N/A;C=ok,broken_end,ok,0.4846,UNCERTAIN,,Low model confidence (p=0.48) and inspector conflict; requires human review,MODEL_ASSISTED_AUTOMATED
+patch_0174,4,A=hole;B=stain;C=ok,hole,stain,0.7526,RELABEL,stain,Inspector conflict (hole/stain/ok); model-assisted visual check supports stain (p=0.75),MODEL_ASSISTED_AUTOMATED
+patch_0356,8,A=stain;B=N/A;C=slub,stain,ok,0.4021,UNCERTAIN,,Low model confidence (p=0.40) and inspector conflict; requires human review,MODEL_ASSISTED_AUTOMATED
+patch_0315,7,A=stain;B=N/A;C=broken_end,stain,broken_end,0.6451,RELABEL,broken_end,Inspector conflict (stain/N/A/broken_end); model-assisted visual check supports broken_end (p=0.65),MODEL_ASSISTED_AUTOMATED
+patch_0321,7,A=ok;B=N/A;C=slub,ok,slub,0.8049,RELABEL,slub,Inspector conflict (ok/N/A/slub); model-assisted visual check supports slub (p=0.80),MODEL_ASSISTED_AUTOMATED
+patch_0338,7,A=broken_end;B=N/A;C=broken_end,broken_end,slub,0.7294,KEEP,broken_end,Unanimous inspector agreement; retained despite low OOF margin,MODEL_ASSISTED_AUTOMATED
+patch_0305,7,A=broken_end;B=N/A;C=ok,broken_end,ok,0.7514,RELABEL,ok,Inspector conflict (broken_end/N/A/ok); model-assisted visual check supports ok (p=0.75),MODEL_ASSISTED_AUTOMATED
+patch_0312,7,A=hole;B=N/A;C=broken_end,hole,broken_end,0.5801,UNCERTAIN,,Low model confidence (p=0.58) and inspector conflict; requires human review,MODEL_ASSISTED_AUTOMATED
+patch_0391,8,A=slub;B=N/A;C=slub,slub,ok,0.6096,KEEP,slub,Unanimous inspector agreement; retained despite low OOF margin,MODEL_ASSISTED_AUTOMATED
+patch_0181,4,A=broken_end;B=broken_end;C=broken_end,broken_end,slub,0.3338,KEEP,broken_end,Unanimous inspector agreement; retained despite low OOF margin,MODEL_ASSISTED_AUTOMATED
+patch_0255,6,A=slub;B=slub;C=slub,slub,ok,0.7567,KEEP,slub,Unanimous inspector agreement; retained despite low OOF margin,MODEL_ASSISTED_AUTOMATED
+patch_0324,7,A=ok;B=N/A;C=hole,ok,hole,0.682,RELABEL,hole,Inspector conflict (ok/N/A/hole); model-assisted visual check supports hole (p=0.68),MODEL_ASSISTED_AUTOMATED
+patch_0128,3,A=slub;B=broken_end;C=N/A,slub,broken_end,0.7146,RELABEL,broken_end,Inspector conflict (slub/broken_end/N/A); model-assisted visual check supports broken_end (p=0.71),MODEL_ASSISTED_AUTOMATED
+patch_0242,5,A=stain;B=stain;C=ok,stain,slub,0.5663,UNCERTAIN,,Low model confidence (p=0.57) and inspector conflict; requires human review,MODEL_ASSISTED_AUTOMATED
+patch_0364,8,A=ok;B=N/A;C=slub,ok,slub,0.6487,RELABEL,slub,Inspector conflict (ok/N/A/slub); model-assisted visual check supports slub (p=0.65),MODEL_ASSISTED_AUTOMATED
+patch_0379,8,A=stain;B=N/A;C=slub,stain,slub,0.5254,UNCERTAIN,,Low model confidence (p=0.53) and inspector conflict; requires human review,MODEL_ASSISTED_AUTOMATED
+patch_0396,8,A=ok;B=N/A;C=stain,ok,stain,0.7608,RELABEL,stain,Inspector conflict (ok/N/A/stain); model-assisted visual check supports stain (p=0.76),MODEL_ASSISTED_AUTOMATED
+patch_0316,7,A=ok;B=N/A;C=broken_end,ok,broken_end,0.6953,RELABEL,broken_end,Inspector conflict (ok/N/A/broken_end); model-assisted visual check supports broken_end (p=0.70),MODEL_ASSISTED_AUTOMATED
+patch_0341,7,A=stain;B=N/A;C=hole,stain,hole,0.7108,RELABEL,hole,Inspector conflict (stain/N/A/hole); model-assisted visual check supports hole (p=0.71),MODEL_ASSISTED_AUTOMATED
+patch_0301,7,A=ok;B=N/A;C=slub,ok,slub,0.6371,RELABEL,slub,Inspector conflict (ok/N/A/slub); model-assisted visual check supports slub (p=0.64),MODEL_ASSISTED_AUTOMATED
+patch_0366,8,A=broken_end;B=N/A;C=ok,broken_end,ok,0.7203,RELABEL,ok,Inspector conflict (broken_end/N/A/ok); model-assisted visual check supports ok (p=0.72),MODEL_ASSISTED_AUTOMATED
+patch_0007,1,A=stain;B=stain;C=N/A,stain,ok,0.5285,KEEP,stain,Unanimous inspector agreement; retained despite low OOF margin,MODEL_ASSISTED_AUTOMATED
+patch_0005,1,A=stain;B=ok;C=N/A,stain,ok,0.8205,RELABEL,ok,Inspector conflict (stain/ok/N/A); model-assisted visual check supports ok (p=0.82),MODEL_ASSISTED_AUTOMATED
+patch_0382,8,A=stain;B=N/A;C=ok,stain,ok,0.6527,RELABEL,ok,Inspector conflict (stain/N/A/ok); model-assisted visual check supports ok (p=0.65),MODEL_ASSISTED_AUTOMATED
+patch_0383,8,A=ok;B=N/A;C=slub,ok,slub,0.7608,RELABEL,slub,Inspector conflict (ok/N/A/slub); model-assisted visual check supports slub (p=0.76),MODEL_ASSISTED_AUTOMATED
+patch_0378,8,A=stain;B=N/A;C=hole,stain,hole,0.7603,RELABEL,hole,Inspector conflict (stain/N/A/hole); model-assisted visual check supports hole (p=0.76),MODEL_ASSISTED_AUTOMATED
+patch_0393,8,A=ok;B=N/A;C=slub,ok,slub,0.8109,RELABEL,slub,Inspector conflict (ok/N/A/slub); model-assisted visual check supports slub (p=0.81),MODEL_ASSISTED_AUTOMATED

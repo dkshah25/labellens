@@ -1,0 +1,9 @@
+image_id,batch,original_labels,house_rule_label,model_suggestion,model_confidence,human_label,notes
+patch_0242,5,A=stain;B=stain;C=ok,stain,slub,0.5663,,
+patch_0312,7,A=hole;B=N/A;C=broken_end,hole,broken_end,0.5801,,
+patch_0314,7,A=broken_end;B=N/A;C=hole,broken_end,hole,0.5195,,
+patch_0356,8,A=stain;B=N/A;C=slub,stain,ok,0.4021,,
+patch_0359,8,A=broken_end;B=N/A;C=ok,broken_end,ok,0.4846,,
+patch_0379,8,A=stain;B=N/A;C=slub,stain,slub,0.5254,,
+patch_0387,8,A=slub;B=N/A;C=hole,slub,hole,0.4034,,
+patch_0404,9,A=slub;B=N/A;C=broken_end,slub,broken_end,0.5861,,

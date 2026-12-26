@@ -1,0 +1,126 @@
+{
+  "row_shift_batches_7_8": {
+    "7": {
+      "n_images": 50,
+      "a_entry_method": [
+        "paper sheet, typed later"
+      ],
+      "c_entry_method": [
+        "tablet"
+      ],
+      "a_labelled_on": [
+        "2026-10-13"
+      ],
+      "c_labelled_on": [
+        "2026-10-13"
+      ],
+      "orig_n": 50,
+      "orig_agree": 12,
+      "orig_pct": 24.0,
+      "bwd_shift_n": 49,
+      "bwd_shift_agree": 45,
+      "bwd_shift_pct": 91.84,
+      "fwd_shift_n": 49,
+      "fwd_shift_agree": 13,
+      "fwd_shift_pct": 26.53,
+      "perm_mean_agree": 13.18,
+      "perm_p_value_bwd": 0.0,
+      "excluded_boundary_A_last": "patch_0350",
+      "excluded_boundary_C_first": "patch_0301",
+      "bwd_disagreements": [
+        {
+          "image_id": "patch_0302",
+          "A": "ok",
+          "C_shifted": "stain"
+        },
+        {
+          "image_id": "patch_0303",
+          "A": "ok",
+          "C_shifted": "stain"
+        },
+        {
+          "image_id": "patch_0335",
+          "A": "stain",
+          "C_shifted": "ok"
+        },
+        {
+          "image_id": "patch_0337",
+          "A": "slub",
+          "C_shifted": "broken_end"
+        }
+      ]
+    },
+    "8": {
+      "n_images": 50,
+      "a_entry_method": [
+        "paper sheet, typed later"
+      ],
+      "c_entry_method": [
+        "tablet"
+      ],
+      "a_labelled_on": [
+        "2026-10-14"
+      ],
+      "c_labelled_on": [
+        "2026-10-14"
+      ],
+      "orig_n": 49,
+      "orig_agree": 6,
+      "orig_pct": 12.24,
+      "bwd_shift_n": 49,
+      "bwd_shift_agree": 43,
+      "bwd_shift_pct": 87.76,
+      "fwd_shift_n": 48,
+      "fwd_shift_agree": 9,
+      "fwd_shift_pct": 18.75,
+      "perm_mean_agree": 10.6,
+      "perm_p_value_bwd": 0.0,
+      "excluded_boundary_A_last": "patch_0400",
+      "excluded_boundary_C_first": "patch_0351",
+      "bwd_disagreements": [
+        {
+          "image_id": "patch_0358",
+          "A": "stain",
+          "C_shifted": "ok"
+        },
+        {
+          "image_id": "patch_0359",
+          "A": "stain",
+          "C_shifted": "ok"
+        },
+        {
+          "image_id": "patch_0362",
+          "A": "stain",
+          "C_shifted": "ok"
+        },
+        {
+          "image_id": "patch_0363",
+          "A": "broken_end",
+          "C_shifted": "slub"
+        },
+        {
+          "image_id": "patch_0380",
+          "A": "stain",
+          "C_shifted": "ok"
+        },
+        {
+          "image_id": "patch_0398",
+          "A": "hole",
+          "C_shifted": "stain"
+        }
+      ]
+    }
+  },
+  "ambiguity_sample_ids": [
+    "patch_0005",
+    "patch_0027",
+    "patch_0203",
+    "patch_0222",
+    "patch_0171",
+    "patch_0256",
+    "patch_0006",
+    "patch_0008",
+    "patch_0004",
+    "patch_0183"
+  ]
+}

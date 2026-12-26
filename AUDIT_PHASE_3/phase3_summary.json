@@ -1,0 +1,18 @@
+{
+  "total_images": 450,
+  "excluded_images": 9,
+  "eligible_images": 441,
+  "status_counts_eligible": {
+    "UNANIMOUS": 304,
+    "NEEDS_ADJUDICATION": 103,
+    "PROVISIONAL_MAJORITY": 34
+  },
+  "rule_counts_eligible": {
+    "UNANIMOUS_2_OF_2": 193,
+    "UNANIMOUS_3_OF_3": 111,
+    "CONFLICT_2_WAY": 98,
+    "MAJORITY_2_OF_3": 34,
+    "SINGLE_ANNOTATION": 3,
+    "CONFLICT_3_WAY": 2
+  }
+}

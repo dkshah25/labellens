@@ -1,0 +1,11 @@
+image_id,batch,labels_shown,visual_observation,consistent_with
+patch_0301,7,A:stain | C:slub,Bright horizontal streak,C (slub)
+patch_0302,7,A:ok | C:stain,Soft dark circular stain,C (stain)
+patch_0307,7,A:ok | C:broken_end,Thin dark vertical line,C (broken_end)
+patch_0314,7,A:broken_end | C:hole,Small very dark ragged hole,C (hole)
+patch_0352,8,A:hole | C:broken_end,Thin dark vertical line,C (broken_end)
+patch_0353,8,A:slub | C:hole,Small very dark ragged hole,C (hole)
+patch_0354,8,A:ok | C:slub,Bright horizontal streak,C (slub)
+patch_0005,1,A:stain | B:ok,Very faint shading; ambiguous,Ambiguous (ok/stain)
+patch_0203,5,A:hole | B:broken_end | C:hole,Small very dark ragged hole,A & C (hole)
+patch_0171,4,A:slub | B:stain | C:slub,Bright horizontal streak,A & C (slub)

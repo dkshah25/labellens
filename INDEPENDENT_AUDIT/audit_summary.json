@@ -1,0 +1,62 @@
+{
+  "counts": {
+    "PASS": 8,
+    "PENDING HUMAN REVIEW": 1
+  },
+  "checks": [
+    {
+      "category": "DATA",
+      "check": "Original CSVs intact",
+      "status": "PASS",
+      "detail": "ann=1050, gold=120"
+    },
+    {
+      "category": "DATA",
+      "check": "Image counts",
+      "status": "PASS",
+      "detail": "train=450, gold=120"
+    },
+    {
+      "category": "DATA",
+      "check": "Excluded images absent from clean_labels.csv",
+      "status": "PASS",
+      "detail": "overlap=0"
+    },
+    {
+      "category": "ANNOTATION",
+      "check": "All 450 images accounted for in label_audit.csv",
+      "status": "PASS",
+      "detail": "rows=450"
+    },
+    {
+      "category": "ANNOTATION",
+      "check": "Uncertain records not silently relabelled",
+      "status": "PASS",
+      "detail": "uncertain_in_clean=0"
+    },
+    {
+      "category": "MODELLING",
+      "check": "3-way gold comparison completed",
+      "status": "PASS",
+      "detail": "strategies=3"
+    },
+    {
+      "category": "VISUAL_REVIEW",
+      "check": "At least 60 difficult images reviewed",
+      "status": "PASS",
+      "detail": "reviewed=60"
+    },
+    {
+      "category": "VISUAL_REVIEW",
+      "check": "Independent human blind validation (20 images)",
+      "status": "PENDING HUMAN REVIEW",
+      "detail": "GUIDE_VALIDATION_20.csv prepared; awaiting human reviewer"
+    },
+    {
+      "category": "DOCUMENTATION",
+      "check": "Memo <= 300 words",
+      "status": "PASS",
+      "detail": "words=221"
+    }
+  ]
+}

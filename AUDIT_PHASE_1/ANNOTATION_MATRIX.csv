@@ -1,0 +1,451 @@
+image_id,batch,entry_method_summary,has_paper_entry,A,B,C,n_available,n_unique,status,majority_label,missing_annotation
+patch_0001,1,A:tablet;B:tablet,False,broken_end,broken_end,N/A,2,1,unanimous,broken_end,False
+patch_0002,1,A:tablet;B:tablet,False,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0003,1,A:tablet;B:tablet,False,stain,stain,N/A,2,1,unanimous,stain,False
+patch_0004,1,A:tablet;B:tablet,False,ok,broken_end,N/A,2,2,disagreement,TIE,False
+patch_0005,1,A:tablet;B:tablet,False,stain,ok,N/A,2,2,disagreement,TIE,False
+patch_0006,1,A:tablet;B:tablet,False,broken_end,slub,N/A,2,2,disagreement,TIE,False
+patch_0007,1,A:tablet;B:tablet,False,stain,stain,N/A,2,1,unanimous,stain,False
+patch_0008,1,A:tablet;B:tablet,False,slub,broken_end,N/A,2,2,disagreement,TIE,False
+patch_0009,1,A:tablet;B:tablet,False,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0010,1,A:tablet;B:tablet,False,slub,slub,N/A,2,1,unanimous,slub,False
+patch_0011,1,A:tablet;B:tablet,False,hole,hole,N/A,2,1,unanimous,hole,False
+patch_0012,1,A:tablet;B:tablet,False,stain,stain,N/A,2,1,unanimous,stain,False
+patch_0013,1,A:tablet;B:tablet,False,slub,slub,N/A,2,1,unanimous,slub,False
+patch_0014,1,A:tablet;B:tablet,False,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0015,1,A:tablet;B:tablet,False,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0016,1,A:tablet;B:tablet,False,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0017,1,A:tablet;B:tablet,False,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0018,1,A:tablet;B:tablet,False,hole,hole,N/A,2,1,unanimous,hole,False
+patch_0019,1,A:tablet;B:tablet,False,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0020,1,A:tablet;B:tablet,False,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0021,1,A:tablet;B:tablet,False,stain,stain,N/A,2,1,unanimous,stain,False
+patch_0022,1,A:tablet;B:tablet,False,slub,slub,N/A,2,1,unanimous,slub,False
+patch_0023,1,A:tablet;B:tablet,False,broken_end,broken_end,N/A,2,1,unanimous,broken_end,False
+patch_0024,1,A:tablet;B:tablet,False,hole,hole,N/A,2,1,unanimous,hole,False
+patch_0025,1,A:tablet;B:tablet,False,stain,stain,N/A,2,1,unanimous,stain,False
+patch_0026,1,A:tablet;B:tablet,False,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0027,1,A:tablet;B:tablet,False,stain,ok,N/A,2,2,disagreement,TIE,False
+patch_0028,1,A:tablet;B:tablet,False,stain,stain,N/A,2,1,unanimous,stain,False
+patch_0029,1,A:tablet;B:tablet,False,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0030,1,A:tablet;B:tablet,False,slub,slub,N/A,2,1,unanimous,slub,False
+patch_0031,1,A:tablet;B:tablet,False,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0032,1,A:tablet;B:tablet,False,hole,hole,N/A,2,1,unanimous,hole,False
+patch_0033,1,A:tablet;B:tablet,False,hole,hole,N/A,2,1,unanimous,hole,False
+patch_0034,1,A:tablet;B:tablet,False,broken_end,broken_end,N/A,2,1,unanimous,broken_end,False
+patch_0035,1,A:tablet;B:tablet,False,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0036,1,A:tablet;B:tablet,False,stain,stain,N/A,2,1,unanimous,stain,False
+patch_0037,1,A:tablet;B:tablet,False,hole,ok,N/A,2,2,disagreement,TIE,False
+patch_0038,1,A:tablet;B:tablet,False,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0039,1,A:tablet;B:tablet,False,hole,hole,N/A,2,1,unanimous,hole,False
+patch_0040,1,A:tablet;B:tablet,False,ok,stain,N/A,2,2,disagreement,TIE,False
+patch_0041,1,A:tablet;B:tablet,False,broken_end,broken_end,N/A,2,1,unanimous,broken_end,False
+patch_0042,1,A:tablet;B:tablet,False,hole,ok,N/A,2,2,disagreement,TIE,False
+patch_0043,1,A:tablet;B:tablet,False,ok,slub,N/A,2,2,disagreement,TIE,False
+patch_0044,1,A:tablet;B:tablet,False,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0045,1,A:tablet;B:tablet,False,broken_end,broken_end,N/A,2,1,unanimous,broken_end,False
+patch_0046,1,A:tablet;B:tablet,False,stain,stain,N/A,2,1,unanimous,stain,False
+patch_0047,1,A:tablet;B:tablet,False,stain,ok,N/A,2,2,disagreement,TIE,False
+patch_0048,1,A:tablet;B:tablet,False,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0049,1,A:tablet;B:tablet,False,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0050,1,A:tablet;B:tablet,False,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0051,2,A:tablet;B:tablet,False,hole,hole,N/A,2,1,unanimous,hole,False
+patch_0052,2,A:tablet;B:tablet,False,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0053,2,A:tablet;B:tablet,False,stain,stain,N/A,2,1,unanimous,stain,False
+patch_0054,2,A:tablet;B:tablet,False,broken_end,broken_end,N/A,2,1,unanimous,broken_end,False
+patch_0055,2,A:tablet;B:tablet,False,ok,hole,N/A,2,2,disagreement,TIE,False
+patch_0056,2,A:tablet;B:tablet,False,ok,stain,N/A,2,2,disagreement,TIE,False
+patch_0057,2,A:tablet;B:tablet,False,hole,stain,N/A,2,2,disagreement,TIE,False
+patch_0058,2,A:tablet;B:tablet,False,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0059,2,A:tablet;B:tablet,False,slub,slub,N/A,2,1,unanimous,slub,False
+patch_0060,2,A:tablet;B:tablet,False,hole,hole,N/A,2,1,unanimous,hole,False
+patch_0061,2,A:tablet;B:tablet,False,stain,stain,N/A,2,1,unanimous,stain,False
+patch_0062,2,A:tablet;B:tablet,False,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0063,2,A:tablet;B:tablet,False,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0064,2,A:tablet;B:tablet,False,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0065,2,A:tablet;B:tablet,False,stain,stain,N/A,2,1,unanimous,stain,False
+patch_0066,2,A:tablet;B:tablet,False,slub,ok,N/A,2,2,disagreement,TIE,False
+patch_0067,2,A:tablet;B:tablet,False,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0068,2,A:tablet;B:tablet,False,broken_end,broken_end,N/A,2,1,unanimous,broken_end,False
+patch_0069,2,A:tablet;B:tablet,False,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0070,2,A:tablet;B:tablet,False,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0071,2,A:tablet;B:tablet,False,stain,stain,N/A,2,1,unanimous,stain,False
+patch_0072,2,A:tablet;B:tablet,False,slub,slub,N/A,2,1,unanimous,slub,False
+patch_0073,2,A:tablet;B:tablet,False,hole,hole,N/A,2,1,unanimous,hole,False
+patch_0074,2,A:tablet;B:tablet,False,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0075,2,A:tablet;B:tablet,False,broken_end,broken_end,N/A,2,1,unanimous,broken_end,False
+patch_0076,2,A:tablet;B:tablet,False,slub,slub,N/A,2,1,unanimous,slub,False
+patch_0077,2,A:tablet;B:tablet,False,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0078,2,A:tablet;B:tablet,False,hole,hole,N/A,2,1,unanimous,hole,False
+patch_0079,2,A:tablet;B:tablet,False,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0080,2,A:tablet;B:tablet,False,hole,hole,N/A,2,1,unanimous,hole,False
+patch_0081,2,A:tablet;B:tablet,False,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0082,2,A:tablet;B:tablet,False,slub,slub,N/A,2,1,unanimous,slub,False
+patch_0083,2,A:tablet;B:tablet,False,stain,stain,N/A,2,1,unanimous,stain,False
+patch_0084,2,A:tablet;B:tablet,False,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0085,2,A:tablet;B:tablet,False,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0086,2,A:tablet;B:tablet,False,stain,stain,N/A,2,1,unanimous,stain,False
+patch_0087,2,A:tablet;B:tablet,False,stain,stain,N/A,2,1,unanimous,stain,False
+patch_0088,2,A:tablet;B:tablet,False,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0089,2,A:tablet;B:tablet,False,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0090,2,A:tablet;B:tablet,False,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0091,2,A:tablet;B:tablet,False,stain,stain,N/A,2,1,unanimous,stain,False
+patch_0092,2,A:tablet;B:tablet,False,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0093,2,A:tablet;B:tablet,False,stain,stain,N/A,2,1,unanimous,stain,False
+patch_0094,2,A:tablet;B:tablet,False,stain,stain,N/A,2,1,unanimous,stain,False
+patch_0095,2,A:tablet;B:tablet,False,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0096,2,A:tablet;B:tablet,False,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0097,2,A:tablet;B:tablet,False,hole,hole,N/A,2,1,unanimous,hole,False
+patch_0098,2,A:tablet;B:tablet,False,stain,stain,N/A,2,1,unanimous,stain,False
+patch_0099,2,A:tablet;B:tablet,False,stain,stain,N/A,2,1,unanimous,stain,False
+patch_0100,2,A:tablet;B:tablet,False,slub,slub,N/A,2,1,unanimous,slub,False
+patch_0101,3,"A:tablet;B:paper sheet, typed later",True,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0102,3,"A:tablet;B:paper sheet, typed later",True,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0103,3,"A:tablet;B:paper sheet, typed later",True,stain,stain,N/A,2,1,unanimous,stain,False
+patch_0104,3,"A:tablet;B:paper sheet, typed later",True,hole,hole,N/A,2,1,unanimous,hole,False
+patch_0105,3,"A:tablet;B:paper sheet, typed later",True,ok,stain,N/A,2,2,disagreement,TIE,False
+patch_0106,3,"A:tablet;B:paper sheet, typed later",True,ok,stain,N/A,2,2,disagreement,TIE,False
+patch_0107,3,"A:tablet;B:paper sheet, typed later",True,stain,stain,N/A,2,1,unanimous,stain,False
+patch_0108,3,"A:tablet;B:paper sheet, typed later",True,stain,stain,N/A,2,1,unanimous,stain,False
+patch_0109,3,"A:tablet;B:paper sheet, typed later",True,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0110,3,"A:tablet;B:paper sheet, typed later",True,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0111,3,"A:tablet;B:paper sheet, typed later",True,broken_end,broken_end,N/A,2,1,unanimous,broken_end,False
+patch_0112,3,"A:tablet;B:paper sheet, typed later",True,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0113,3,"A:tablet;B:paper sheet, typed later",True,stain,stain,N/A,2,1,unanimous,stain,False
+patch_0114,3,"A:tablet;B:paper sheet, typed later",True,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0115,3,"A:tablet;B:paper sheet, typed later",True,slub,slub,N/A,2,1,unanimous,slub,False
+patch_0116,3,"A:tablet;B:paper sheet, typed later",True,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0117,3,"A:tablet;B:paper sheet, typed later",True,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0118,3,"A:tablet;B:paper sheet, typed later",True,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0119,3,"A:tablet;B:paper sheet, typed later",True,stain,stain,N/A,2,1,unanimous,stain,False
+patch_0120,3,"A:tablet;B:paper sheet, typed later",True,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0121,3,"A:tablet;B:paper sheet, typed later",True,hole,hole,N/A,2,1,unanimous,hole,False
+patch_0122,3,"A:tablet;B:paper sheet, typed later",True,hole,hole,N/A,2,1,unanimous,hole,False
+patch_0123,3,"A:tablet;B:paper sheet, typed later",True,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0124,3,"A:tablet;B:paper sheet, typed later",True,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0125,3,"A:tablet;B:paper sheet, typed later",True,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0126,3,"A:tablet;B:paper sheet, typed later",True,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0127,3,"A:tablet;B:paper sheet, typed later",True,stain,stain,N/A,2,1,unanimous,stain,False
+patch_0128,3,"A:tablet;B:paper sheet, typed later",True,slub,broken_end,N/A,2,2,disagreement,TIE,False
+patch_0129,3,"A:tablet;B:paper sheet, typed later",True,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0130,3,"A:tablet;B:paper sheet, typed later",True,stain,stain,N/A,2,1,unanimous,stain,False
+patch_0131,3,"A:tablet;B:paper sheet, typed later",True,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0132,3,"A:tablet;B:paper sheet, typed later",True,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0133,3,"A:tablet;B:paper sheet, typed later",True,hole,hole,N/A,2,1,unanimous,hole,False
+patch_0134,3,"A:tablet;B:paper sheet, typed later",True,stain,ok,N/A,2,2,disagreement,TIE,False
+patch_0135,3,"A:tablet;B:paper sheet, typed later",True,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0136,3,"A:tablet;B:paper sheet, typed later",True,hole,hole,N/A,2,1,unanimous,hole,False
+patch_0137,3,"A:tablet;B:paper sheet, typed later",True,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0138,3,"A:tablet;B:paper sheet, typed later",True,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0139,3,"A:tablet;B:paper sheet, typed later",True,slub,slub,N/A,2,1,unanimous,slub,False
+patch_0140,3,"A:tablet;B:paper sheet, typed later",True,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0141,3,"A:tablet;B:paper sheet, typed later",True,broken_end,broken_end,N/A,2,1,unanimous,broken_end,False
+patch_0142,3,"A:tablet;B:paper sheet, typed later",True,broken_end,broken_end,N/A,2,1,unanimous,broken_end,False
+patch_0143,3,"A:tablet;B:paper sheet, typed later",True,stain,stain,N/A,2,1,unanimous,stain,False
+patch_0144,3,"A:tablet;B:paper sheet, typed later",True,stain,stain,N/A,2,1,unanimous,stain,False
+patch_0145,3,"A:tablet;B:paper sheet, typed later",True,ok,hole,N/A,2,2,disagreement,TIE,False
+patch_0146,3,"A:tablet;B:paper sheet, typed later",True,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0147,3,"A:tablet;B:paper sheet, typed later",True,ok,ok,N/A,2,1,unanimous,ok,False
+patch_0148,3,"A:tablet;B:paper sheet, typed later",True,slub,slub,N/A,2,1,unanimous,slub,False
+patch_0149,3,"A:tablet;B:paper sheet, typed later",True,stain,stain,N/A,2,1,unanimous,stain,False
+patch_0150,3,"A:tablet;B:paper sheet, typed later",True,stain,stain,N/A,2,1,unanimous,stain,False
+patch_0151,4,A:tablet;B:tablet;C:tablet,False,broken_end,broken_end,broken_end,3,1,unanimous,broken_end,False
+patch_0152,4,A:tablet;B:tablet;C:tablet,False,stain,stain,stain,3,1,unanimous,stain,False
+patch_0153,4,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0154,4,A:tablet;B:tablet;C:tablet,False,hole,hole,hole,3,1,unanimous,hole,False
+patch_0155,4,A:tablet;B:tablet;C:tablet,False,broken_end,broken_end,broken_end,3,1,unanimous,broken_end,False
+patch_0156,4,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0157,4,A:tablet;B:tablet;C:tablet,False,stain,stain,stain,3,1,unanimous,stain,False
+patch_0158,4,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0159,4,A:tablet;B:tablet;C:tablet,False,slub,slub,broken_end,3,2,disagreement,slub,False
+patch_0160,4,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0161,4,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0162,4,A:tablet;B:tablet;C:tablet,False,stain,ok,ok,3,2,disagreement,ok,False
+patch_0163,4,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0164,4,A:tablet;B:tablet;C:tablet,False,slub,slub,slub,3,1,unanimous,slub,False
+patch_0165,4,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0166,4,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0167,4,A:tablet;B:tablet;C:tablet,False,stain,stain,stain,3,1,unanimous,stain,False
+patch_0168,4,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0169,4,A:tablet;B:tablet;C:tablet,False,slub,slub,broken_end,3,2,disagreement,slub,False
+patch_0170,4,A:tablet;B:tablet;C:tablet,False,hole,hole,hole,3,1,unanimous,hole,False
+patch_0171,4,A:tablet;B:tablet;C:tablet,False,slub,stain,slub,3,2,disagreement,slub,False
+patch_0172,4,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0173,4,A:tablet;B:tablet;C:tablet,False,hole,hole,hole,3,1,unanimous,hole,False
+patch_0174,4,A:tablet;B:tablet;C:tablet,False,hole,stain,ok,3,3,disagreement,TIE,False
+patch_0175,4,A:tablet;B:tablet;C:tablet,False,slub,slub,slub,3,1,unanimous,slub,False
+patch_0176,4,A:tablet;B:tablet;C:tablet,False,stain,stain,stain,3,1,unanimous,stain,False
+patch_0177,4,A:tablet;B:tablet;C:tablet,False,slub,broken_end,broken_end,3,2,disagreement,broken_end,False
+patch_0178,4,A:tablet;B:tablet;C:tablet,False,hole,stain,stain,3,2,disagreement,stain,False
+patch_0179,4,A:tablet;B:tablet;C:tablet,False,hole,hole,stain,3,2,disagreement,hole,False
+patch_0180,4,A:tablet;B:tablet;C:tablet,False,ok,hole,ok,3,2,disagreement,ok,False
+patch_0181,4,A:tablet;B:tablet;C:tablet,False,broken_end,broken_end,broken_end,3,1,unanimous,broken_end,False
+patch_0182,4,A:tablet;B:tablet;C:tablet,False,broken_end,broken_end,broken_end,3,1,unanimous,broken_end,False
+patch_0183,4,A:tablet;B:tablet;C:tablet,False,ok,broken_end,ok,3,2,disagreement,ok,False
+patch_0184,4,A:tablet;B:tablet;C:tablet,False,slub,slub,slub,3,1,unanimous,slub,False
+patch_0185,4,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0186,4,A:tablet;B:tablet;C:tablet,False,hole,hole,hole,3,1,unanimous,hole,False
+patch_0187,4,A:tablet;B:tablet;C:tablet,False,broken_end,broken_end,broken_end,3,1,unanimous,broken_end,False
+patch_0188,4,A:tablet;B:tablet;C:tablet,False,ok,hole,ok,3,2,disagreement,ok,False
+patch_0189,4,A:tablet;B:tablet;C:tablet,False,broken_end,slub,slub,3,2,disagreement,slub,False
+patch_0190,4,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0191,4,A:tablet;B:tablet;C:tablet,False,hole,hole,hole,3,1,unanimous,hole,False
+patch_0192,4,A:tablet;B:tablet;C:tablet,False,broken_end,broken_end,broken_end,3,1,unanimous,broken_end,False
+patch_0193,4,A:tablet;B:tablet;C:tablet,False,slub,slub,slub,3,1,unanimous,slub,False
+patch_0194,4,A:tablet;B:tablet;C:tablet,False,broken_end,broken_end,broken_end,3,1,unanimous,broken_end,False
+patch_0195,4,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0196,4,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0197,4,A:tablet;B:tablet;C:tablet,False,broken_end,broken_end,broken_end,3,1,unanimous,broken_end,False
+patch_0198,4,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0199,4,A:tablet;B:tablet;C:tablet,False,stain,stain,stain,3,1,unanimous,stain,False
+patch_0200,4,A:tablet;B:tablet;C:tablet,False,broken_end,broken_end,broken_end,3,1,unanimous,broken_end,False
+patch_0201,5,A:tablet;B:tablet;C:tablet,False,hole,hole,hole,3,1,unanimous,hole,False
+patch_0202,5,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0203,5,A:tablet;B:tablet;C:tablet,False,hole,broken_end,hole,3,2,disagreement,hole,False
+patch_0204,5,A:tablet;B:tablet;C:tablet,False,hole,hole,hole,3,1,unanimous,hole,False
+patch_0205,5,A:tablet;B:tablet;C:tablet,False,hole,hole,hole,3,1,unanimous,hole,False
+patch_0206,5,A:tablet;B:tablet;C:tablet,False,stain,stain,ok,3,2,disagreement,stain,False
+patch_0207,5,A:tablet;B:tablet;C:tablet,False,ok,slub,ok,3,2,disagreement,ok,False
+patch_0208,5,A:tablet;B:tablet;C:tablet,False,hole,hole,hole,3,1,unanimous,hole,False
+patch_0209,5,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0210,5,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0211,5,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0212,5,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0213,5,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0214,5,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0215,5,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0216,5,A:tablet;B:tablet;C:tablet,False,slub,ok,slub,3,2,disagreement,slub,False
+patch_0217,5,A:tablet;B:tablet;C:tablet,False,slub,slub,slub,3,1,unanimous,slub,False
+patch_0218,5,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0219,5,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0220,5,A:tablet;B:tablet;C:tablet,False,stain,stain,stain,3,1,unanimous,stain,False
+patch_0221,5,A:tablet;B:tablet;C:tablet,False,stain,hole,ok,3,3,disagreement,TIE,False
+patch_0222,5,A:tablet;B:tablet;C:tablet,False,broken_end,hole,broken_end,3,2,disagreement,broken_end,False
+patch_0223,5,A:tablet;B:tablet;C:tablet,False,stain,stain,ok,3,2,disagreement,stain,False
+patch_0224,5,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0225,5,A:tablet;B:tablet;C:tablet,False,stain,stain,stain,3,1,unanimous,stain,False
+patch_0226,5,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0227,5,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0228,5,A:tablet;B:tablet;C:tablet,False,broken_end,broken_end,broken_end,3,1,unanimous,broken_end,False
+patch_0229,5,A:tablet;B:tablet;C:tablet,False,broken_end,broken_end,broken_end,3,1,unanimous,broken_end,False
+patch_0230,5,A:tablet;B:tablet;C:tablet,False,slub,hole,slub,3,2,disagreement,slub,False
+patch_0231,5,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0232,5,A:tablet;B:tablet;C:tablet,False,hole,hole,hole,3,1,unanimous,hole,False
+patch_0233,5,A:tablet;B:tablet;C:tablet,False,broken_end,broken_end,broken_end,3,1,unanimous,broken_end,False
+patch_0234,5,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0235,5,A:tablet;B:tablet;C:tablet,False,stain,ok,ok,3,2,disagreement,ok,False
+patch_0236,5,A:tablet;B:tablet;C:tablet,False,broken_end,broken_end,broken_end,3,1,unanimous,broken_end,False
+patch_0237,5,A:tablet;B:tablet;C:tablet,False,ok,hole,ok,3,2,disagreement,ok,False
+patch_0238,5,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0239,5,A:tablet;B:tablet;C:tablet,False,slub,slub,slub,3,1,unanimous,slub,False
+patch_0240,5,A:tablet;B:tablet;C:tablet,False,stain,stain,ok,3,2,disagreement,stain,False
+patch_0241,5,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0242,5,A:tablet;B:tablet;C:tablet,False,stain,stain,ok,3,2,disagreement,stain,False
+patch_0243,5,A:tablet;B:tablet;C:tablet,False,stain,stain,stain,3,1,unanimous,stain,False
+patch_0244,5,A:tablet;B:tablet;C:tablet,False,stain,stain,ok,3,2,disagreement,stain,False
+patch_0245,5,A:tablet;B:tablet;C:tablet,False,hole,hole,hole,3,1,unanimous,hole,False
+patch_0246,5,A:tablet;B:tablet;C:tablet,False,broken_end,ok,broken_end,3,2,disagreement,broken_end,False
+patch_0247,5,A:tablet;B:tablet;C:tablet,False,stain,stain,stain,3,1,unanimous,stain,False
+patch_0248,5,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0249,5,A:tablet;B:tablet;C:tablet,False,hole,hole,hole,3,1,unanimous,hole,False
+patch_0250,5,A:tablet;B:tablet;C:tablet,False,hole,hole,hole,3,1,unanimous,hole,False
+patch_0251,6,A:tablet;B:tablet;C:tablet,False,slub,slub,slub,3,1,unanimous,slub,False
+patch_0252,6,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0253,6,A:tablet;B:tablet;C:tablet,False,hole,hole,hole,3,1,unanimous,hole,False
+patch_0254,6,A:tablet;B:tablet;C:tablet,False,slub,slub,slub,3,1,unanimous,slub,False
+patch_0255,6,A:tablet;B:tablet;C:tablet,False,slub,slub,slub,3,1,unanimous,slub,False
+patch_0256,6,A:tablet;B:tablet;C:tablet,False,slub,stain,slub,3,2,disagreement,slub,False
+patch_0257,6,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0258,6,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0259,6,A:tablet;B:tablet;C:tablet,False,slub,slub,slub,3,1,unanimous,slub,False
+patch_0260,6,A:tablet;B:tablet;C:tablet,False,stain,stain,stain,3,1,unanimous,stain,False
+patch_0261,6,A:tablet;B:tablet;C:tablet,False,hole,hole,hole,3,1,unanimous,hole,False
+patch_0262,6,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0263,6,A:tablet;B:tablet;C:tablet,False,slub,slub,slub,3,1,unanimous,slub,False
+patch_0264,6,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0265,6,A:tablet;B:tablet;C:tablet,False,hole,hole,hole,3,1,unanimous,hole,False
+patch_0266,6,A:tablet;B:tablet;C:tablet,False,broken_end,broken_end,slub,3,2,disagreement,broken_end,False
+patch_0267,6,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0268,6,A:tablet;B:tablet;C:tablet,False,stain,stain,stain,3,1,unanimous,stain,False
+patch_0269,6,A:tablet;B:tablet;C:tablet,False,slub,slub,slub,3,1,unanimous,slub,False
+patch_0270,6,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0271,6,A:tablet;B:tablet;C:tablet,False,stain,stain,stain,3,1,unanimous,stain,False
+patch_0272,6,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0273,6,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0274,6,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0275,6,A:tablet;B:tablet;C:tablet,False,hole,stain,stain,3,2,disagreement,stain,False
+patch_0276,6,A:tablet;B:tablet;C:tablet,False,ok,slub,ok,3,2,disagreement,ok,False
+patch_0277,6,A:tablet;B:tablet;C:tablet,False,ok,stain,ok,3,2,disagreement,ok,False
+patch_0278,6,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0279,6,A:tablet;B:tablet;C:tablet,False,broken_end,broken_end,broken_end,3,1,unanimous,broken_end,False
+patch_0280,6,A:tablet;B:tablet;C:tablet,False,broken_end,broken_end,broken_end,3,1,unanimous,broken_end,False
+patch_0281,6,A:tablet;B:tablet;C:tablet,False,broken_end,broken_end,broken_end,3,1,unanimous,broken_end,False
+patch_0282,6,A:tablet;B:tablet;C:tablet,False,stain,ok,ok,3,2,disagreement,ok,False
+patch_0283,6,A:tablet;B:tablet;C:tablet,False,slub,slub,slub,3,1,unanimous,slub,False
+patch_0284,6,A:tablet;B:tablet;C:tablet,False,broken_end,broken_end,broken_end,3,1,unanimous,broken_end,False
+patch_0285,6,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0286,6,A:tablet;B:tablet;C:tablet,False,hole,hole,hole,3,1,unanimous,hole,False
+patch_0287,6,A:tablet;B:tablet;C:tablet,False,hole,hole,hole,3,1,unanimous,hole,False
+patch_0288,6,A:tablet;B:tablet;C:tablet,False,stain,stain,ok,3,2,disagreement,stain,False
+patch_0289,6,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0290,6,A:tablet;B:tablet;C:tablet,False,slub,hole,slub,3,2,disagreement,slub,False
+patch_0291,6,A:tablet;B:tablet;C:tablet,False,slub,slub,slub,3,1,unanimous,slub,False
+patch_0292,6,A:tablet;B:tablet;C:tablet,False,stain,stain,stain,3,1,unanimous,stain,False
+patch_0293,6,A:tablet;B:tablet;C:tablet,False,stain,stain,stain,3,1,unanimous,stain,False
+patch_0294,6,A:tablet;B:tablet;C:tablet,False,stain,slub,stain,3,2,disagreement,stain,False
+patch_0295,6,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0296,6,A:tablet;B:tablet;C:tablet,False,broken_end,broken_end,broken_end,3,1,unanimous,broken_end,False
+patch_0297,6,A:tablet;B:tablet;C:tablet,False,ok,ok,ok,3,1,unanimous,ok,False
+patch_0298,6,A:tablet;B:tablet;C:tablet,False,hole,hole,hole,3,1,unanimous,hole,False
+patch_0299,6,A:tablet;B:tablet;C:tablet,False,stain,hole,stain,3,2,disagreement,stain,False
+patch_0300,6,A:tablet;B:tablet;C:tablet,False,hole,hole,hole,3,1,unanimous,hole,False
+patch_0301,7,"A:paper sheet, typed later;C:tablet",True,stain,N/A,slub,2,2,disagreement,TIE,False
+patch_0302,7,"A:paper sheet, typed later;C:tablet",True,ok,N/A,stain,2,2,disagreement,TIE,False
+patch_0303,7,"A:paper sheet, typed later;C:tablet",True,ok,N/A,stain,2,2,disagreement,TIE,False
+patch_0304,7,"A:paper sheet, typed later;C:tablet",True,ok,N/A,stain,2,2,disagreement,TIE,False
+patch_0305,7,"A:paper sheet, typed later;C:tablet",True,stain,N/A,ok,2,2,disagreement,TIE,False
+patch_0306,7,"A:paper sheet, typed later;C:tablet",True,broken_end,N/A,stain,2,2,disagreement,TIE,False
+patch_0307,7,"A:paper sheet, typed later;C:tablet",True,ok,N/A,broken_end,2,2,disagreement,TIE,False
+patch_0308,7,"A:paper sheet, typed later;C:tablet",True,ok,N/A,ok,2,1,unanimous,ok,False
+patch_0309,7,"A:paper sheet, typed later;C:tablet",True,stain,N/A,ok,2,2,disagreement,TIE,False
+patch_0310,7,"A:paper sheet, typed later;C:tablet",True,stain,N/A,stain,2,1,unanimous,stain,False
+patch_0311,7,"A:paper sheet, typed later;C:tablet",True,broken_end,N/A,stain,2,2,disagreement,TIE,False
+patch_0312,7,"A:paper sheet, typed later;C:tablet",True,ok,N/A,broken_end,2,2,disagreement,TIE,False
+patch_0313,7,"A:paper sheet, typed later;C:tablet",True,hole,N/A,ok,2,2,disagreement,TIE,False
+patch_0314,7,"A:paper sheet, typed later;C:tablet",True,broken_end,N/A,hole,2,2,disagreement,TIE,False
+patch_0315,7,"A:paper sheet, typed later;C:tablet",True,broken_end,N/A,broken_end,2,1,unanimous,broken_end,False
+patch_0316,7,"A:paper sheet, typed later;C:tablet",True,stain,N/A,broken_end,2,2,disagreement,TIE,False
+patch_0317,7,"A:paper sheet, typed later;C:tablet",True,ok,N/A,stain,2,2,disagreement,TIE,False
+patch_0318,7,"A:paper sheet, typed later;C:tablet",True,slub,N/A,ok,2,2,disagreement,TIE,False
+patch_0319,7,"A:paper sheet, typed later;C:tablet",True,hole,N/A,slub,2,2,disagreement,TIE,False
+patch_0320,7,"A:paper sheet, typed later;C:tablet",True,slub,N/A,hole,2,2,disagreement,TIE,False
+patch_0321,7,"A:paper sheet, typed later;C:tablet",True,ok,N/A,slub,2,2,disagreement,TIE,False
+patch_0322,7,"A:paper sheet, typed later;C:tablet",True,ok,N/A,ok,2,1,unanimous,ok,False
+patch_0323,7,"A:paper sheet, typed later;C:tablet",True,hole,N/A,ok,2,2,disagreement,TIE,False
+patch_0324,7,"A:paper sheet, typed later;C:tablet",True,hole,N/A,hole,2,1,unanimous,hole,False
+patch_0325,7,"A:paper sheet, typed later;C:tablet",True,ok,N/A,hole,2,2,disagreement,TIE,False
+patch_0326,7,"A:paper sheet, typed later;C:tablet",True,stain,N/A,ok,2,2,disagreement,TIE,False
+patch_0327,7,"A:paper sheet, typed later;C:tablet",True,ok,N/A,stain,2,2,disagreement,TIE,False
+patch_0328,7,"A:paper sheet, typed later;C:tablet",True,stain,N/A,ok,2,2,disagreement,TIE,False
+patch_0329,7,"A:paper sheet, typed later;C:tablet",True,ok,N/A,stain,2,2,disagreement,TIE,False
+patch_0330,7,"A:paper sheet, typed later;C:tablet",True,ok,N/A,ok,2,1,unanimous,ok,False
+patch_0331,7,"A:paper sheet, typed later;C:tablet",True,ok,N/A,ok,2,1,unanimous,ok,False
+patch_0332,7,"A:paper sheet, typed later;C:tablet",True,broken_end,N/A,ok,2,2,disagreement,TIE,False
+patch_0333,7,"A:paper sheet, typed later;C:tablet",True,ok,N/A,broken_end,2,2,disagreement,TIE,False
+patch_0334,7,"A:paper sheet, typed later;C:tablet",True,hole,N/A,ok,2,2,disagreement,TIE,False
+patch_0335,7,"A:paper sheet, typed later;C:tablet",True,stain,N/A,hole,2,2,disagreement,TIE,False
+patch_0336,7,"A:paper sheet, typed later;C:tablet",True,stain,N/A,ok,2,2,disagreement,TIE,False
+patch_0337,7,"A:paper sheet, typed later;C:tablet",True,slub,N/A,stain,2,2,disagreement,TIE,False
+patch_0338,7,"A:paper sheet, typed later;C:tablet",True,stain,N/A,broken_end,2,2,disagreement,TIE,False
+patch_0339,7,"A:paper sheet, typed later;C:tablet",True,broken_end,N/A,stain,2,2,disagreement,TIE,False
+patch_0340,7,"A:paper sheet, typed later;C:tablet",True,hole,N/A,broken_end,2,2,disagreement,TIE,False
+patch_0341,7,"A:paper sheet, typed later;C:tablet",True,broken_end,N/A,hole,2,2,disagreement,TIE,False
+patch_0342,7,"A:paper sheet, typed later;C:tablet",True,stain,N/A,broken_end,2,2,disagreement,TIE,False
+patch_0343,7,"A:paper sheet, typed later;C:tablet",True,stain,N/A,stain,2,1,unanimous,stain,False
+patch_0344,7,"A:paper sheet, typed later;C:tablet",True,stain,N/A,stain,2,1,unanimous,stain,False
+patch_0345,7,"A:paper sheet, typed later;C:tablet",True,ok,N/A,stain,2,2,disagreement,TIE,False
+patch_0346,7,"A:paper sheet, typed later;C:tablet",True,ok,N/A,ok,2,1,unanimous,ok,False
+patch_0347,7,"A:paper sheet, typed later;C:tablet",True,ok,N/A,ok,2,1,unanimous,ok,False
+patch_0348,7,"A:paper sheet, typed later;C:tablet",True,broken_end,N/A,ok,2,2,disagreement,TIE,False
+patch_0349,7,"A:paper sheet, typed later;C:tablet",True,ok,N/A,broken_end,2,2,disagreement,TIE,False
+patch_0350,7,"A:paper sheet, typed later;C:tablet",True,ok,N/A,ok,2,1,unanimous,ok,False
+patch_0351,8,"A:paper sheet, typed later;C:tablet",True,broken_end,N/A,ok,2,2,disagreement,TIE,False
+patch_0352,8,"A:paper sheet, typed later;C:tablet",True,hole,N/A,broken_end,2,2,disagreement,TIE,False
+patch_0353,8,"A:paper sheet, typed later;C:tablet",True,slub,N/A,hole,2,2,disagreement,TIE,False
+patch_0354,8,"A:paper sheet, typed later;C:tablet",True,ok,N/A,slub,2,2,disagreement,TIE,False
+patch_0355,8,"A:paper sheet, typed later;C:tablet",True,slub,N/A,ok,2,2,disagreement,TIE,False
+patch_0356,8,"A:paper sheet, typed later;C:tablet",True,ok,N/A,slub,2,2,disagreement,TIE,False
+patch_0357,8,"A:paper sheet, typed later;C:tablet",True,stain,N/A,ok,2,2,disagreement,TIE,False
+patch_0358,8,"A:paper sheet, typed later;C:tablet",True,stain,N/A,stain,2,1,unanimous,stain,False
+patch_0359,8,"A:paper sheet, typed later;C:tablet",True,stain,N/A,ok,2,2,disagreement,TIE,False
+patch_0360,8,"A:paper sheet, typed later;C:tablet",True,broken_end,N/A,ok,2,2,disagreement,TIE,False
+patch_0361,8,"A:paper sheet, typed later;C:tablet",True,slub,N/A,broken_end,2,2,disagreement,TIE,False
+patch_0362,8,"A:paper sheet, typed later;C:tablet",True,stain,N/A,slub,2,2,disagreement,TIE,False
+patch_0363,8,"A:paper sheet, typed later;C:tablet",True,broken_end,N/A,ok,2,2,disagreement,TIE,False
+patch_0364,8,"A:paper sheet, typed later;C:tablet",True,ok,N/A,slub,2,2,disagreement,TIE,False
+patch_0365,8,"A:paper sheet, typed later;C:tablet",True,ok,N/A,ok,2,1,unanimous,ok,False
+patch_0366,8,"A:paper sheet, typed later;C:tablet",True,stain,N/A,ok,2,2,disagreement,TIE,False
+patch_0367,8,"A:paper sheet, typed later;C:tablet",True,broken_end,N/A,stain,2,2,disagreement,TIE,False
+patch_0368,8,"A:paper sheet, typed later;C:tablet",True,slub,N/A,broken_end,2,2,disagreement,TIE,False
+patch_0369,8,"A:paper sheet, typed later;C:tablet",True,ok,N/A,slub,2,2,disagreement,TIE,False
+patch_0370,8,"A:paper sheet, typed later;C:tablet",True,broken_end,N/A,ok,2,2,disagreement,TIE,False
+patch_0371,8,"A:paper sheet, typed later;C:tablet",True,hole,N/A,broken_end,2,2,disagreement,TIE,False
+patch_0372,8,"A:paper sheet, typed later;C:tablet",True,ok,N/A,hole,2,2,disagreement,TIE,False
+patch_0373,8,"A:paper sheet, typed later;C:tablet",True,broken_end,N/A,ok,2,2,disagreement,TIE,False
+patch_0374,8,"A:paper sheet, typed later;C:tablet",True,stain,N/A,broken_end,2,2,disagreement,TIE,False
+patch_0375,8,"A:paper sheet, typed later;C:tablet",True,hole,N/A,stain,2,2,disagreement,TIE,False
+patch_0376,8,"A:paper sheet, typed later;C:tablet",True,broken_end,N/A,hole,2,2,disagreement,TIE,False
+patch_0377,8,"A:paper sheet, typed later;C:tablet",True,hole,N/A,broken_end,2,2,disagreement,TIE,False
+patch_0378,8,"A:paper sheet, typed later;C:tablet",True,slub,N/A,hole,2,2,disagreement,TIE,False
+patch_0379,8,"A:paper sheet, typed later;C:tablet",True,stain,N/A,slub,2,2,disagreement,TIE,False
+patch_0380,8,"A:paper sheet, typed later;C:tablet",True,stain,N/A,stain,2,1,unanimous,stain,False
+patch_0381,8,"A:paper sheet, typed later;C:tablet",True,ok,N/A,ok,2,1,unanimous,ok,False
+patch_0382,8,"A:paper sheet, typed later;C:tablet",True,slub,N/A,ok,2,2,disagreement,TIE,False
+patch_0383,8,"A:paper sheet, typed later;C:tablet",True,stain,N/A,slub,2,2,disagreement,TIE,False
+patch_0384,8,"A:paper sheet, typed later;C:tablet",True,ok,N/A,stain,2,2,disagreement,TIE,False
+patch_0385,8,"A:paper sheet, typed later;C:tablet",True,ok,N/A,ok,2,1,unanimous,ok,False
+patch_0386,8,"A:paper sheet, typed later;C:tablet",True,hole,N/A,ok,2,2,disagreement,TIE,False
+patch_0387,8,"A:paper sheet, typed later;C:tablet",True,stain,N/A,hole,2,2,disagreement,TIE,False
+patch_0388,8,"A:paper sheet, typed later;C:tablet",True,slub,N/A,stain,2,2,disagreement,TIE,False
+patch_0389,8,"A:paper sheet, typed later;C:tablet",True,hole,N/A,slub,2,2,disagreement,TIE,False
+patch_0390,8,"A:paper sheet, typed later;C:tablet",True,slub,N/A,hole,2,2,disagreement,TIE,False
+patch_0391,8,"A:paper sheet, typed later;C:tablet",True,hole,N/A,slub,2,2,disagreement,TIE,False
+patch_0392,8,"A:paper sheet, typed later;C:tablet",True,slub,N/A,hole,2,2,disagreement,TIE,False
+patch_0393,8,"A:paper sheet, typed later;C:tablet",True,ok,N/A,slub,2,2,disagreement,TIE,False
+patch_0394,8,"A:paper sheet, typed later;C:tablet",True,ok,N/A,ok,2,1,unanimous,ok,False
+patch_0395,8,"A:paper sheet, typed later;C:tablet",True,stain,N/A,ok,2,2,disagreement,TIE,False
+patch_0396,8,"A:paper sheet, typed later;C:tablet",True,slub,N/A,stain,2,2,disagreement,TIE,False
+patch_0397,8,"A:paper sheet, typed later;C:tablet",True,ok,N/A,slub,2,2,disagreement,TIE,False
+patch_0398,8,"A:paper sheet, typed later;C:tablet",True,hole,N/A,ok,2,2,disagreement,TIE,False
+patch_0399,8,"A:paper sheet, typed later;C:tablet",True,ok,N/A,stain,2,2,disagreement,TIE,False
+patch_0400,8,"A:paper sheet, typed later;C:tablet",True,,N/A,ok,1,1,disagreement,ok,True
+patch_0401,9,A:tablet;C:tablet,False,hole,N/A,hole,2,1,unanimous,hole,False
+patch_0402,9,A:tablet;C:tablet,False,ok,N/A,ok,2,1,unanimous,ok,False
+patch_0403,9,A:tablet;C:tablet,False,slub,N/A,slub,2,1,unanimous,slub,False
+patch_0404,9,A:tablet;C:tablet,False,slub,N/A,broken_end,2,2,disagreement,TIE,False
+patch_0405,9,A:tablet;C:tablet,False,ok,N/A,ok,2,1,unanimous,ok,False
+patch_0406,9,A:tablet;C:tablet,False,ok,N/A,ok,2,1,unanimous,ok,False
+patch_0407,9,A:tablet;C:tablet,False,slub,N/A,slub,2,1,unanimous,slub,False
+patch_0408,9,A:tablet;C:tablet,False,ok,N/A,ok,2,1,unanimous,ok,False
+patch_0409,9,A:tablet;C:tablet,False,stain,N/A,stain,2,1,unanimous,stain,False
+patch_0410,9,A:tablet;C:tablet,False,slub,N/A,slub,2,1,unanimous,slub,False
+patch_0411,9,A:tablet;C:tablet,False,stain,N/A,hole,2,2,disagreement,TIE,False
+patch_0412,9,A:tablet;C:tablet,False,ok,N/A,stain,2,2,disagreement,TIE,False
+patch_0413,9,A:tablet;C:tablet,False,ok,N/A,ok,2,1,unanimous,ok,False
+patch_0414,9,A:tablet;C:tablet,False,stain,N/A,stain,2,1,unanimous,stain,False
+patch_0415,9,A:tablet;C:tablet,False,stain,N/A,stain,2,1,unanimous,stain,False
+patch_0416,9,A:tablet;C:tablet,False,ok,N/A,ok,2,1,unanimous,ok,False
+patch_0417,9,A:tablet;C:tablet,False,ok,N/A,ok,2,1,unanimous,ok,False
+patch_0418,9,A:tablet;C:tablet,False,hole,N/A,hole,2,1,unanimous,hole,False
+patch_0419,9,A:tablet;C:tablet,False,ok,N/A,ok,2,1,unanimous,ok,False
+patch_0420,9,A:tablet;C:tablet,False,slub,N/A,slub,2,1,unanimous,slub,False
+patch_0421,9,A:tablet;C:tablet,False,ok,N/A,ok,2,1,unanimous,ok,False
+patch_0422,9,A:tablet;C:tablet,False,hole,N/A,hole,2,1,unanimous,hole,False
+patch_0423,9,A:tablet;C:tablet,False,broken_end,N/A,broken_end,2,1,unanimous,broken_end,False
+patch_0424,9,A:tablet;C:tablet,False,hole,N/A,hole,2,1,unanimous,hole,False
+patch_0425,9,A:tablet;C:tablet,False,stain,N/A,stain,2,1,unanimous,stain,False
+patch_0426,9,A:tablet;C:tablet,False,broken_end,N/A,broken_end,2,1,unanimous,broken_end,False
+patch_0427,9,A:tablet;C:tablet,False,stain,N/A,stain,2,1,unanimous,stain,False
+patch_0428,9,A:tablet;C:tablet,False,slub,N/A,slub,2,1,unanimous,slub,False
+patch_0429,9,A:tablet;C:tablet,False,ok,N/A,ok,2,1,unanimous,ok,False
+patch_0430,9,A:tablet;C:tablet,False,hole,N/A,hole,2,1,unanimous,hole,False
+patch_0431,9,A:tablet;C:tablet,False,stain,N/A,hole,2,2,disagreement,TIE,False
+patch_0432,9,A:tablet;C:tablet,False,ok,N/A,stain,2,2,disagreement,TIE,False
+patch_0433,9,A:tablet;C:tablet,False,ok,N/A,ok,2,1,unanimous,ok,False
+patch_0434,9,A:tablet;C:tablet,False,ok,N/A,ok,2,1,unanimous,ok,False
+patch_0435,9,A:tablet;C:tablet,False,ok,N/A,ok,2,1,unanimous,ok,False
+patch_0436,9,A:tablet;C:tablet,False,broken_end,N/A,broken_end,2,1,unanimous,broken_end,False
+patch_0437,9,A:tablet;C:tablet,False,stain,N/A,stain,2,1,unanimous,stain,False
+patch_0438,9,A:tablet;C:tablet,False,hole,N/A,hole,2,1,unanimous,hole,False
+patch_0439,9,A:tablet;C:tablet,False,broken_end,N/A,broken_end,2,1,unanimous,broken_end,False
+patch_0440,9,A:tablet;C:tablet,False,slub,N/A,slub,2,1,unanimous,slub,False
+patch_0441,9,A:tablet;C:tablet,False,hole,N/A,hole,2,1,unanimous,hole,False
+patch_0442,9,A:tablet;C:tablet,False,ok,N/A,ok,2,1,unanimous,ok,False
+patch_0443,9,A:tablet;C:tablet,False,broken_end,N/A,broken_end,2,1,unanimous,broken_end,False
+patch_0444,9,A:tablet;C:tablet,False,ok,N/A,ok,2,1,unanimous,ok,False
+patch_0445,9,A:tablet;C:tablet,False,slub,N/A,slub,2,1,unanimous,slub,False
+patch_0446,9,A:tablet;C:tablet,False,stain,N/A,stain,2,1,unanimous,stain,False
+patch_0447,9,A:tablet;C:tablet,False,broken_end,N/A,broken_end,2,1,unanimous,broken_end,False
+patch_0448,9,A:tablet;C:tablet,False,slub,N/A,slub,2,1,unanimous,slub,False
+patch_0449,9,A:tablet;C:tablet,False,ok,N/A,ok,2,1,unanimous,ok,False
+patch_0450,9,A:tablet;C:tablet,False,ok,N/A,ok,2,1,unanimous,ok,False

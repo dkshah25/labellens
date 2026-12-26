@@ -1,0 +1,99 @@
+{
+  "total_annotations": 1050,
+  "unique_images": 450,
+  "unanimous_images": 308,
+  "unanimous_pct": 68.44,
+  "disagreement_images": 142,
+  "disagreement_pct": 31.56,
+  "pairwise_agreement": [
+    {
+      "pair": "A_vs_B",
+      "n": 300,
+      "agree": 255,
+      "pct_agree": 85.0,
+      "cohen_kappa": 0.798
+    },
+    {
+      "pair": "A_vs_C",
+      "n": 299,
+      "agree": 194,
+      "pct_agree": 64.88,
+      "cohen_kappa": 0.5384
+    },
+    {
+      "pair": "B_vs_C",
+      "n": 150,
+      "agree": 121,
+      "pct_agree": 80.67,
+      "cohen_kappa": 0.7437
+    }
+  ],
+  "entry_method_summary": [
+    {
+      "group": "tablet_only",
+      "n_images": 300,
+      "unanimous": 245,
+      "disagreement": 55,
+      "pct_unanimous": 81.67
+    },
+    {
+      "group": "contains_paper_entry",
+      "n_images": 150,
+      "unanimous": 63,
+      "disagreement": 87,
+      "pct_unanimous": 42.0
+    }
+  ],
+  "top_disagreement_combinations": [
+    {
+      "combination": "ok | stain",
+      "count": 28,
+      "pct_of_disagreements": 19.72
+    },
+    {
+      "combination": "broken_end | ok",
+      "count": 12,
+      "pct_of_disagreements": 8.45
+    },
+    {
+      "combination": "ok | slub",
+      "count": 12,
+      "pct_of_disagreements": 8.45
+    },
+    {
+      "combination": "hole | ok",
+      "count": 11,
+      "pct_of_disagreements": 7.75
+    },
+    {
+      "combination": "broken_end | stain",
+      "count": 8,
+      "pct_of_disagreements": 5.63
+    },
+    {
+      "combination": "hole | slub",
+      "count": 8,
+      "pct_of_disagreements": 5.63
+    },
+    {
+      "combination": "slub | stain",
+      "count": 7,
+      "pct_of_disagreements": 4.93
+    },
+    {
+      "combination": "broken_end | hole",
+      "count": 7,
+      "pct_of_disagreements": 4.93
+    },
+    {
+      "combination": "broken_end | slub",
+      "count": 6,
+      "pct_of_disagreements": 4.23
+    },
+    {
+      "combination": "hole | stain",
+      "count": 6,
+      "pct_of_disagreements": 4.23
+    }
+  ]
+}

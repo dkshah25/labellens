@@ -1,0 +1,4 @@
+strategy,n_train,n_excluded_from_450,gold_accuracy,gold_macro_f1
+A_HOUSE_RULE,441,9,0.8833,0.8814
+B_UNANIMOUS_ONLY,304,146,0.9083,0.9077
+C_FINAL_CLEANED,433,17,0.9167,0.9153
