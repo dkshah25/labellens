@@ -1,0 +1,11 @@
+image_id,batch,original_labels,house_rule_label,model_pred,model_confidence,action,review_label,reason,review_type
+patch_0318,7,A=hole;B=N/A;C=ok,hole,ok,0.7192,RELABEL,ok,Inspector conflict (hole/N/A/ok); model-assisted visual check supports ok (p=0.72),MODEL_ASSISTED_AUTOMATED
+patch_0322,7,A=hole;B=N/A;C=ok,hole,ok,0.8004,RELABEL,ok,Inspector conflict (hole/N/A/ok); model-assisted visual check supports ok (p=0.80),MODEL_ASSISTED_AUTOMATED
+patch_0381,8,A=slub;B=N/A;C=ok,slub,ok,0.6423,RELABEL,ok,Inspector conflict (slub/N/A/ok); model-assisted visual check supports ok (p=0.64),MODEL_ASSISTED_AUTOMATED
+patch_0323,7,A=hole;B=N/A;C=ok,hole,ok,0.7499,RELABEL,ok,Inspector conflict (hole/N/A/ok); model-assisted visual check supports ok (p=0.75),MODEL_ASSISTED_AUTOMATED
+patch_0385,8,A=hole;B=N/A;C=ok,hole,ok,0.7317,RELABEL,ok,Inspector conflict (hole/N/A/ok); model-assisted visual check supports ok (p=0.73),MODEL_ASSISTED_AUTOMATED
+patch_0351,8,A=hole;B=N/A;C=ok,hole,ok,0.7289,RELABEL,ok,Inspector conflict (hole/N/A/ok); model-assisted visual check supports ok (p=0.73),MODEL_ASSISTED_AUTOMATED
+patch_0360,8,A=slub;B=N/A;C=ok,slub,ok,0.719,RELABEL,ok,Inspector conflict (slub/N/A/ok); model-assisted visual check supports ok (p=0.72),MODEL_ASSISTED_AUTOMATED
+patch_0320,7,A=ok;B=N/A;C=hole,ok,hole,0.8206,RELABEL,hole,Inspector conflict (ok/N/A/hole); model-assisted visual check supports hole (p=0.82),MODEL_ASSISTED_AUTOMATED
+patch_0368,8,A=ok;B=N/A;C=broken_end,ok,broken_end,0.6462,RELABEL,broken_end,Inspector conflict (ok/N/A/broken_end); model-assisted visual check supports broken_end (p=0.65),MODEL_ASSISTED_AUTOMATED
+patch_0362,8,A=broken_end;B=N/A;C=slub,broken_end,ok,0.7666,RELABEL,ok,Inspector conflict (broken_end/N/A/slub); model-assisted visual check supports ok (p=0.77),MODEL_ASSISTED_AUTOMATED

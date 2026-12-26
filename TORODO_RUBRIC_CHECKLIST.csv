@@ -1,0 +1,18 @@
+requirement_id,requirement,category,deliverable_path,evidence,verification_method,status,pending_action
+M-01,Open >=10 pictures and read labelling_guide.md,Mandatory,reports/mandatory_10_image_review.md,10 images documented across all 5 classes,File & image inspection,PASS,None
+M-02,Construct annotation matrix (1 row/image 1 col/inspector),Mandatory,AUDIT_PHASE_1/ANNOTATION_MATRIX.csv,450 rows with A B C batch entry_method status,Automated CSV check,PASS,None
+M-03,Report unanimous and disagreement counts and percentages,Mandatory,AUDIT_PHASE_1/AGREEMENT_REPORT.md,308 unanimous (68.44%) and 142 disagreement (31.56%),Reproduced from annotations.csv,PASS,None
+M-04,Check inspector accuracy against gold_labels.csv (or majority fallback),Mandatory,AUDIT_PHASE_0/GOLD_SET_ISOLATION_AUDIT.md,0 overlapping IDs verified; gold isolated,Automated ID & hash check,PASS,None
+M-05,Review 10 difficult pictures with label and reason,Mandatory,reports/mandatory_10_difficult_images.md,10 disagreement images with proposed label and reason,File & CSV check,PASS,None
+M-06,Write 5-8 sentence reflection,Mandatory,reports/mandatory_reflection.md,5 sentences explaining row-shift and ok/stain ambiguity,Sentence count & content check,PASS,None
+O-01,Pairwise Cohen's kappa overall and per batch,Optional,AUDIT_PHASE_1/PAIRWISE_AGREEMENT.csv,A-B 0.7980; A-C 0.5384; B-C 0.7437; per-batch table,Reproduced via sklearn,PASS,None
+O-02,Data hygiene & pixel-level duplicate detection,Optional,AUDIT_PHASE_3/EXCLUDED_TRAINING_IMAGES.csv,6 train-gold pixel duplicates + 3 near-black frames excluded,SHA-256 pixel hash check,PASS,None
+O-03,Evidence-backed root-cause & row-shift resolution,Optional,AUDIT_PHASE_2/ROW_SHIFT_EVIDENCE.md,Batch 7-8 A-shift confirmed visually & statistically,Contact sheet + permutation test,PASS,None
+O-04,5-fold stratified OOF baseline model,Optional,AUDIT_PHASE_4/baseline_oof_predictions.csv,RBF_SVM_PatchFeatures OOF macro-F1 0.7488,StratifiedKFold(5) check,PASS,None
+O-05,Review >=60 difficult images with contact sheet,Optional,AUDIT_PHASE_5/flagged_contact_sheet.png,60 images reviewed (model-assisted),CSV & image check,PASS,None
+O-06,label_audit.csv and clean_labels.csv,Optional,outputs/clean_labels.csv,450 audited (KEEP 386 RELABEL 47 REMOVE 9 UNCERTAIN 8); 433 clean,Unit test & audit script,PASS,None
+O-07,Three-way gold-set model comparison,Optional,AUDIT_PHASE_7/MODEL_COMPARISON.md,House-rule 0.8814 vs Unanimous 0.9077 vs Cleaned 0.9153,Unit test & bootstrap CI,PASS,None
+O-08,Memo <=300 words,Optional,memo.md,Under 300 words addressed to Quality Head,Word count check,PASS,None
+O-09,Improved one-page labelling guide,Optional,labelling_guide.md,5 classes with clear & boundary examples,File check,PASS,None
+O-10,20-image blind validation by second person,Optional,human_review/guide_validation_template.csv,Template prepared without final labels,File check,PENDING HUMAN REVIEW,Independent human reviewer must label 20 images
+P-01,Public GitHub repo & executed notebook,Publication,notebooks/label_quality_audit_executed.ipynb,Published to dkshah25/labellens with executed notebook,Live gh repo view,PASS,None
